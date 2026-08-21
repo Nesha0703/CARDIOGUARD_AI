@@ -1,0 +1,75 @@
+{
+  "deployed_model": "catboost",
+  "training_date": "2026-08-21T09:49:32.689739",
+  "dataset_size": 291,
+  "train_size": 232,
+  "test_size": 59,
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "feature_importance": {
+    "oldpeak": 15.1833,
+    "thalach": 12.4877,
+    "cp_0": 8.8312,
+    "age": 8.485,
+    "chol": 7.6875,
+    "thal_2": 7.6513,
+    "trestbps": 7.6505,
+    "cp_2": 4.9627,
+    "slope_2": 3.2212,
+    "ca_2": 3.087,
+    "ca_0": 2.9279,
+    "thal_3": 2.4891,
+    "slope_1": 2.2816,
+    "restecg_1": 2.0335,
+    "restecg_0": 1.9949,
+    "exang_1": 1.7071,
+    "exang_0": 1.4829,
+    "fbs_0": 1.4285,
+    "fbs_1": 0.8515,
+    "ca_1": 0.7903,
+    "sex_1": 0.774,
+    "sex_0": 0.7601,
+    "cp_3": 0.4244,
+    "cp_1": 0.3867,
+    "ca_3": 0.2133,
+    "thal_1": 0.1675,
+    "slope_0": 0.0228,
+    "ca_4": 0.0116,
+    "restecg_2": 0.0045,
+    "thal_0": 0.0002
+  },
+  "model_metrics": {
+    "catboost": {
+      "accuracy": 0.8644,
+      "precision": 0.8444,
+      "recall": 0.9744,
+      "f1_score": 0.9048,
+      "roc_auc": 0.9231,
+      "confusion_matrix": [
+        [
+          13,
+          7
+        ],
+        [
+          1,
+          38
+        ]
+      ],
+      "cv_accuracy_mean": 0.8449,
+      "cv_accuracy_std": 0.0414
+    }
+  }
+}

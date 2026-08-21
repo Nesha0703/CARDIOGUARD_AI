@@ -1,0 +1,5548 @@
+[
+  {
+    "id": "CG-IN-0001",
+    "first_name": "Tanvi",
+    "last_name": "Joshi",
+    "age": 29,
+    "sex": 0,
+    "blood_type": "AB-",
+    "email": "tanvi.joshi@medmail.in",
+    "phone": "+91 945422 4598",
+    "address": "Flat 887, Linking Road, Hyderabad, Telangana",
+    "insurance_id": "ABHA-TS-817870",
+    "cp": 0,
+    "trestbps": 146,
+    "chol": 374,
+    "fbs": 1,
+    "restecg": 2,
+    "thalach": 100,
+    "exang": 1,
+    "oldpeak": 1.7,
+    "slope": 0,
+    "ca": 3,
+    "thal": 3,
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Coronary Artery Disease"
+    ],
+    "medications": [
+      "Ramipril 5mg",
+      "Hydrochlorothiazide 12.5mg",
+      "Aspirin 75mg",
+      "Telmisartan 40mg"
+    ],
+    "allergies": [
+      "ACE Inhibitors",
+      "Aspirin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 374,
+      "ldl": 96,
+      "hdl": 49,
+      "triglycerides": 269,
+      "fasting_glucose": 162,
+      "hba1c": 8.1,
+      "creatinine": 1.3,
+      "egfr": 71,
+      "bnp": 393,
+      "troponin": 0.171,
+      "crp": 4.2
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-03",
+        "systolic_bp": 146,
+        "diastolic_bp": 76,
+        "heart_rate": 99,
+        "cholesterol": 379,
+        "weight_kg": 58.8,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-04-21",
+        "systolic_bp": 155,
+        "diastolic_bp": 75,
+        "heart_rate": 109,
+        "cholesterol": 374,
+        "weight_kg": 93.4,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-05-27",
+        "systolic_bp": 151,
+        "diastolic_bp": 77,
+        "heart_rate": 111,
+        "cholesterol": 379,
+        "weight_kg": 76.2,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-07-06",
+        "systolic_bp": 157,
+        "diastolic_bp": 82,
+        "heart_rate": 102,
+        "cholesterol": 363,
+        "weight_kg": 92.9,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-08-09",
+        "systolic_bp": 136,
+        "diastolic_bp": 80,
+        "heart_rate": 88,
+        "cholesterol": 378,
+        "weight_kg": 87.6,
+        "notes": "Glycemic & CV Risk Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 22.9,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2025-05-17"
+  },
+  {
+    "id": "CG-IN-0002",
+    "first_name": "Suresh",
+    "last_name": "Pandey",
+    "age": 32,
+    "sex": 1,
+    "blood_type": "B-",
+    "email": "suresh.pandey@medmail.in",
+    "phone": "+91 985889 9317",
+    "address": "Flat 257, Vasant Kunj, Kochi, Kerala",
+    "insurance_id": "ABHA-KL-738551",
+    "cp": 1,
+    "trestbps": 118,
+    "chol": 218,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 167,
+    "exang": 0,
+    "oldpeak": 0.9,
+    "slope": 2,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Ischemic Heart Disease"
+    ],
+    "medications": [
+      "Metoprolol Succinate 50mg"
+    ],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 218,
+      "ldl": 84,
+      "hdl": 50,
+      "triglycerides": 201,
+      "fasting_glucose": 82,
+      "hba1c": 5.2,
+      "creatinine": 1.7,
+      "egfr": 83,
+      "bnp": 79,
+      "troponin": 0.028,
+      "crp": 1.5
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-11",
+        "systolic_bp": 129,
+        "diastolic_bp": 71,
+        "heart_rate": 173,
+        "cholesterol": 234,
+        "weight_kg": 83.5,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-24",
+        "systolic_bp": 125,
+        "diastolic_bp": 82,
+        "heart_rate": 168,
+        "cholesterol": 216,
+        "weight_kg": 92.8,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-08-06",
+        "systolic_bp": 126,
+        "diastolic_bp": 73,
+        "heart_rate": 177,
+        "cholesterol": 227,
+        "weight_kg": 77.0,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 30.9,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2024-10-26"
+  },
+  {
+    "id": "CG-IN-0003",
+    "first_name": "Rajesh",
+    "last_name": "Gupta",
+    "age": 59,
+    "sex": 1,
+    "blood_type": "O-",
+    "email": "rajesh.gupta@medmail.in",
+    "phone": "+91 997912 4006",
+    "address": "Flat 356, Vasant Kunj, Pune, Maharashtra",
+    "insurance_id": "ABHA-MH-392075",
+    "cp": 1,
+    "trestbps": 124,
+    "chol": 185,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 145,
+    "exang": 1,
+    "oldpeak": 0.8,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Obstructive Sleep Apnea"
+    ],
+    "medications": [],
+    "allergies": [
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      },
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      },
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 185,
+      "ldl": 156,
+      "hdl": 38,
+      "triglycerides": 105,
+      "fasting_glucose": 97,
+      "hba1c": 5.4,
+      "creatinine": 1.5,
+      "egfr": 63,
+      "bnp": 46,
+      "troponin": 0.011,
+      "crp": 1.5
+    },
+    "visit_history": [
+      {
+        "date": "2025-08-02",
+        "systolic_bp": 125,
+        "diastolic_bp": 79,
+        "heart_rate": 143,
+        "cholesterol": 193,
+        "weight_kg": 71.6,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2025-12-21",
+        "systolic_bp": 137,
+        "diastolic_bp": 83,
+        "heart_rate": 155,
+        "cholesterol": 193,
+        "weight_kg": 60.0,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-01-16",
+        "systolic_bp": 133,
+        "diastolic_bp": 83,
+        "heart_rate": 136,
+        "cholesterol": 201,
+        "weight_kg": 57.6,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-03-05",
+        "systolic_bp": 114,
+        "diastolic_bp": 96,
+        "heart_rate": 131,
+        "cholesterol": 188,
+        "weight_kg": 55.0,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-05-16",
+        "systolic_bp": 128,
+        "diastolic_bp": 82,
+        "heart_rate": 133,
+        "cholesterol": 182,
+        "weight_kg": 61.4,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-06-04",
+        "systolic_bp": 130,
+        "diastolic_bp": 85,
+        "heart_rate": 137,
+        "cholesterol": 181,
+        "weight_kg": 52.3,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-06-28",
+        "systolic_bp": 135,
+        "diastolic_bp": 90,
+        "heart_rate": 136,
+        "cholesterol": 186,
+        "weight_kg": 68.8,
+        "notes": "Routine Clinical Monitoring"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 26.1,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2026-05-11"
+  },
+  {
+    "id": "CG-IN-0004",
+    "first_name": "Indira",
+    "last_name": "Mehta",
+    "age": 33,
+    "sex": 0,
+    "blood_type": "A-",
+    "email": "indira.mehta@medmail.in",
+    "phone": "+91 981152 8508",
+    "address": "Flat 176, Park Street, Hyderabad, Telangana",
+    "insurance_id": "ABHA-TS-751332",
+    "cp": 2,
+    "trestbps": 135,
+    "chol": 182,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 197,
+    "exang": 1,
+    "oldpeak": 0.1,
+    "slope": 0,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Atrial Fibrillation"
+    ],
+    "medications": [
+      "Amlodipine 5mg"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "NOS3",
+        "variant": "G894T",
+        "risk": "Coronary vasospasm & endothelial dysfunction"
+      },
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      },
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 182,
+      "ldl": 189,
+      "hdl": 48,
+      "triglycerides": 142,
+      "fasting_glucose": 92,
+      "hba1c": 5.0,
+      "creatinine": 1.1,
+      "egfr": 88,
+      "bnp": 73,
+      "troponin": 0.014,
+      "crp": 2.0
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-24",
+        "systolic_bp": 142,
+        "diastolic_bp": 69,
+        "heart_rate": 195,
+        "cholesterol": 169,
+        "weight_kg": 69.6,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-06-18",
+        "systolic_bp": 125,
+        "diastolic_bp": 87,
+        "heart_rate": 184,
+        "cholesterol": 179,
+        "weight_kg": 69.0,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-08-12",
+        "systolic_bp": 141,
+        "diastolic_bp": 83,
+        "heart_rate": 195,
+        "cholesterol": 197,
+        "weight_kg": 58.6,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 22.7,
+    "family_history_cvd": false,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2025-07-09"
+  },
+  {
+    "id": "CG-IN-0005",
+    "first_name": "Divya",
+    "last_name": "Nair",
+    "age": 43,
+    "sex": 0,
+    "blood_type": "A-",
+    "email": "divya.nair@medmail.in",
+    "phone": "+91 945065 5371",
+    "address": "Flat 492, Banjara Hills, New Delhi, Delhi",
+    "insurance_id": "ABHA-DL-266931",
+    "cp": 3,
+    "trestbps": 124,
+    "chol": 222,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 142,
+    "exang": 1,
+    "oldpeak": 0.8,
+    "slope": 1,
+    "ca": 1,
+    "thal": 2,
+    "conditions": [],
+    "medications": [],
+    "allergies": [
+      "NSAIDs",
+      "ACE Inhibitors"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      },
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 222,
+      "ldl": 188,
+      "hdl": 47,
+      "triglycerides": 311,
+      "fasting_glucose": 82,
+      "hba1c": 5.6,
+      "creatinine": 1.5,
+      "egfr": 102,
+      "bnp": 18,
+      "troponin": 0.01,
+      "crp": 2.3
+    },
+    "visit_history": [
+      {
+        "date": "2025-07-02",
+        "systolic_bp": 129,
+        "diastolic_bp": 96,
+        "heart_rate": 154,
+        "cholesterol": 230,
+        "weight_kg": 92.9,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2025-10-30",
+        "systolic_bp": 129,
+        "diastolic_bp": 72,
+        "heart_rate": 140,
+        "cholesterol": 212,
+        "weight_kg": 53.8,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-02-11",
+        "systolic_bp": 123,
+        "diastolic_bp": 74,
+        "heart_rate": 148,
+        "cholesterol": 219,
+        "weight_kg": 80.0,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-04-13",
+        "systolic_bp": 134,
+        "diastolic_bp": 96,
+        "heart_rate": 131,
+        "cholesterol": 238,
+        "weight_kg": 53.5,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-17",
+        "systolic_bp": 135,
+        "diastolic_bp": 82,
+        "heart_rate": 144,
+        "cholesterol": 231,
+        "weight_kg": 75.6,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-06-06",
+        "systolic_bp": 113,
+        "diastolic_bp": 68,
+        "heart_rate": 137,
+        "cholesterol": 212,
+        "weight_kg": 78.8,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-15",
+        "systolic_bp": 120,
+        "diastolic_bp": 96,
+        "heart_rate": 154,
+        "cholesterol": 207,
+        "weight_kg": 55.9,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 32.4,
+    "family_history_cvd": true,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2025-03-17"
+  },
+  {
+    "id": "CG-IN-0006",
+    "first_name": "Abhishek",
+    "last_name": "Chopra",
+    "age": 47,
+    "sex": 1,
+    "blood_type": "AB-",
+    "email": "abhishek.chopra@medmail.in",
+    "phone": "+91 943780 2389",
+    "address": "Flat 196, Linking Road, Hyderabad, Telangana",
+    "insurance_id": "ABHA-TS-397571",
+    "cp": 1,
+    "trestbps": 152,
+    "chol": 337,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 116,
+    "exang": 1,
+    "oldpeak": 1.8,
+    "slope": 1,
+    "ca": 3,
+    "thal": 3,
+    "conditions": [
+      "Dyslipidemia",
+      "Coronary Artery Disease",
+      "Hypertension",
+      "Chronic Kidney Disease"
+    ],
+    "medications": [
+      "Torsemide 10mg",
+      "Clopidogrel 75mg",
+      "Metformin 500mg SR"
+    ],
+    "allergies": [
+      "Statins",
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      },
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      },
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 337,
+      "ldl": 106,
+      "hdl": 45,
+      "triglycerides": 200,
+      "fasting_glucose": 175,
+      "hba1c": 7.9,
+      "creatinine": 1.4,
+      "egfr": 109,
+      "bnp": 346,
+      "troponin": 0.12,
+      "crp": 4.7
+    },
+    "visit_history": [
+      {
+        "date": "2025-10-22",
+        "systolic_bp": 158,
+        "diastolic_bp": 77,
+        "heart_rate": 113,
+        "cholesterol": 354,
+        "weight_kg": 87.0,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-03-06",
+        "systolic_bp": 149,
+        "diastolic_bp": 84,
+        "heart_rate": 110,
+        "cholesterol": 345,
+        "weight_kg": 65.7,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-03-31",
+        "systolic_bp": 146,
+        "diastolic_bp": 81,
+        "heart_rate": 122,
+        "cholesterol": 343,
+        "weight_kg": 80.4,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-05-26",
+        "systolic_bp": 153,
+        "diastolic_bp": 70,
+        "heart_rate": 122,
+        "cholesterol": 340,
+        "weight_kg": 78.2,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-08-13",
+        "systolic_bp": 162,
+        "diastolic_bp": 81,
+        "heart_rate": 101,
+        "cholesterol": 352,
+        "weight_kg": 90.9,
+        "notes": "Post-Stress Test Review"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 29.6,
+    "family_history_cvd": true,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2026-02-01"
+  },
+  {
+    "id": "CG-IN-0007",
+    "first_name": "Neha",
+    "last_name": "Pillai",
+    "age": 30,
+    "sex": 0,
+    "blood_type": "A+",
+    "email": "neha.pillai@medmail.in",
+    "phone": "+91 911320 7232",
+    "address": "Flat 461, Malabar Hill, Kochi, Kerala",
+    "insurance_id": "ABHA-KL-600149",
+    "cp": 3,
+    "trestbps": 134,
+    "chol": 208,
+    "fbs": 0,
+    "restecg": 0,
+    "thalach": 198,
+    "exang": 0,
+    "oldpeak": 0.3,
+    "slope": 0,
+    "ca": 0,
+    "thal": 1,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Atrial Fibrillation"
+    ],
+    "medications": [
+      "Telmisartan 40mg",
+      "Ramipril 5mg"
+    ],
+    "allergies": [
+      "Penicillin",
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 208,
+      "ldl": 160,
+      "hdl": 45,
+      "triglycerides": 106,
+      "fasting_glucose": 98,
+      "hba1c": 5.1,
+      "creatinine": 1.2,
+      "egfr": 103,
+      "bnp": 22,
+      "troponin": 0.011,
+      "crp": 1.3
+    },
+    "visit_history": [
+      {
+        "date": "2025-10-06",
+        "systolic_bp": 124,
+        "diastolic_bp": 72,
+        "heart_rate": 187,
+        "cholesterol": 204,
+        "weight_kg": 68.1,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2025-12-06",
+        "systolic_bp": 124,
+        "diastolic_bp": 90,
+        "heart_rate": 192,
+        "cholesterol": 205,
+        "weight_kg": 63.4,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-02-21",
+        "systolic_bp": 146,
+        "diastolic_bp": 92,
+        "heart_rate": 195,
+        "cholesterol": 221,
+        "weight_kg": 78.3,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-05-16",
+        "systolic_bp": 141,
+        "diastolic_bp": 94,
+        "heart_rate": 195,
+        "cholesterol": 222,
+        "weight_kg": 69.9,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-05-17",
+        "systolic_bp": 145,
+        "diastolic_bp": 95,
+        "heart_rate": 195,
+        "cholesterol": 218,
+        "weight_kg": 62.9,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-08-07",
+        "systolic_bp": 147,
+        "diastolic_bp": 82,
+        "heart_rate": 195,
+        "cholesterol": 223,
+        "weight_kg": 93.5,
+        "notes": "Routine Clinical Monitoring"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 30.8,
+    "family_history_cvd": false,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2025-02-17"
+  },
+  {
+    "id": "CG-IN-0008",
+    "first_name": "Radhika",
+    "last_name": "Pillai",
+    "age": 45,
+    "sex": 0,
+    "blood_type": "AB+",
+    "email": "radhika.pillai@medmail.in",
+    "phone": "+91 914978 2669",
+    "address": "Flat 801, Civil Lines, Mumbai, Maharashtra",
+    "insurance_id": "ABHA-MH-831059",
+    "cp": 0,
+    "trestbps": 183,
+    "chol": 338,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 141,
+    "exang": 0,
+    "oldpeak": 3.1,
+    "slope": 2,
+    "ca": 3,
+    "thal": 2,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Dyslipidemia",
+      "Chronic Kidney Disease",
+      "Type 2 Diabetes Mellitus",
+      "Hypertension"
+    ],
+    "medications": [
+      "Amlodipine 5mg",
+      "Clopidogrel 75mg",
+      "Metformin 500mg SR"
+    ],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      },
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 338,
+      "ldl": 193,
+      "hdl": 51,
+      "triglycerides": 117,
+      "fasting_glucose": 149,
+      "hba1c": 5.9,
+      "creatinine": 1.0,
+      "egfr": 98,
+      "bnp": 323,
+      "troponin": 0.209,
+      "crp": 4.5
+    },
+    "visit_history": [
+      {
+        "date": "2025-10-24",
+        "systolic_bp": 190,
+        "diastolic_bp": 91,
+        "heart_rate": 148,
+        "cholesterol": 327,
+        "weight_kg": 84.7,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-04-03",
+        "systolic_bp": 189,
+        "diastolic_bp": 74,
+        "heart_rate": 140,
+        "cholesterol": 336,
+        "weight_kg": 84.2,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-05-12",
+        "systolic_bp": 197,
+        "diastolic_bp": 68,
+        "heart_rate": 145,
+        "cholesterol": 329,
+        "weight_kg": 62.0,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-05-28",
+        "systolic_bp": 178,
+        "diastolic_bp": 88,
+        "heart_rate": 128,
+        "cholesterol": 322,
+        "weight_kg": 83.7,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-06-28",
+        "systolic_bp": 197,
+        "diastolic_bp": 81,
+        "heart_rate": 134,
+        "cholesterol": 325,
+        "weight_kg": 71.8,
+        "notes": "Cardiology OPD Follow-up"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 31.6,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-07-11"
+  },
+  {
+    "id": "CG-IN-0009",
+    "first_name": "Amit",
+    "last_name": "Verma",
+    "age": 70,
+    "sex": 1,
+    "blood_type": "B-",
+    "email": "amit.verma@medmail.in",
+    "phone": "+91 889779 4033",
+    "address": "Flat 857, Jayanagar 4th Block, Jaipur, Rajasthan",
+    "insurance_id": "ABHA-RJ-300845",
+    "cp": 1,
+    "trestbps": 194,
+    "chol": 342,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 147,
+    "exang": 1,
+    "oldpeak": 3.0,
+    "slope": 2,
+    "ca": 2,
+    "thal": 3,
+    "conditions": [
+      "Obstructive Sleep Apnea",
+      "Coronary Artery Disease",
+      "Chronic Kidney Disease"
+    ],
+    "medications": [
+      "Rosuvastatin 10mg",
+      "Clopidogrel 75mg",
+      "Carvedilol 6.25mg",
+      "Torsemide 10mg",
+      "Amlodipine 5mg",
+      "Metformin 500mg SR"
+    ],
+    "allergies": [
+      "Sulphonamides"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      },
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 342,
+      "ldl": 124,
+      "hdl": 53,
+      "triglycerides": 180,
+      "fasting_glucose": 164,
+      "hba1c": 7.4,
+      "creatinine": 1.0,
+      "egfr": 79,
+      "bnp": 181,
+      "troponin": 0.17,
+      "crp": 5.5
+    },
+    "visit_history": [
+      {
+        "date": "2025-12-04",
+        "systolic_bp": 207,
+        "diastolic_bp": 68,
+        "heart_rate": 134,
+        "cholesterol": 342,
+        "weight_kg": 61.3,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2025-12-05",
+        "systolic_bp": 203,
+        "diastolic_bp": 86,
+        "heart_rate": 143,
+        "cholesterol": 354,
+        "weight_kg": 75.2,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2025-12-28",
+        "systolic_bp": 199,
+        "diastolic_bp": 92,
+        "heart_rate": 139,
+        "cholesterol": 354,
+        "weight_kg": 79.1,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-03-27",
+        "systolic_bp": 182,
+        "diastolic_bp": 84,
+        "heart_rate": 138,
+        "cholesterol": 329,
+        "weight_kg": 62.1,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-06-18",
+        "systolic_bp": 197,
+        "diastolic_bp": 74,
+        "heart_rate": 143,
+        "cholesterol": 340,
+        "weight_kg": 66.3,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-10",
+        "systolic_bp": 201,
+        "diastolic_bp": 89,
+        "heart_rate": 144,
+        "cholesterol": 345,
+        "weight_kg": 53.2,
+        "notes": "Routine Clinical Monitoring"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 23.6,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2026-03-21"
+  },
+  {
+    "id": "CG-IN-0010",
+    "first_name": "Neha",
+    "last_name": "Kulkarni",
+    "age": 46,
+    "sex": 0,
+    "blood_type": "B-",
+    "email": "neha.kulkarni@medmail.in",
+    "phone": "+91 884241 7965",
+    "address": "Flat 764, Anna Salai, New Delhi, Delhi",
+    "insurance_id": "ABHA-DL-220351",
+    "cp": 1,
+    "trestbps": 174,
+    "chol": 267,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 112,
+    "exang": 0,
+    "oldpeak": 1.8,
+    "slope": 2,
+    "ca": 1,
+    "thal": 3,
+    "conditions": [
+      "Coronary Artery Disease",
+      "Chronic Kidney Disease",
+      "Obstructive Sleep Apnea",
+      "Atrial Fibrillation",
+      "Dyslipidemia"
+    ],
+    "medications": [
+      "Telmisartan 40mg",
+      "Aspirin 75mg",
+      "Amlodipine 5mg"
+    ],
+    "allergies": [
+      "Sulphonamides",
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 267,
+      "ldl": 107,
+      "hdl": 34,
+      "triglycerides": 149,
+      "fasting_glucose": 111,
+      "hba1c": 8.3,
+      "creatinine": 1.4,
+      "egfr": 108,
+      "bnp": 156,
+      "troponin": 0.164,
+      "crp": 10.8
+    },
+    "visit_history": [
+      {
+        "date": "2025-10-03",
+        "systolic_bp": 164,
+        "diastolic_bp": 73,
+        "heart_rate": 97,
+        "cholesterol": 275,
+        "weight_kg": 70.9,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2025-10-19",
+        "systolic_bp": 168,
+        "diastolic_bp": 76,
+        "heart_rate": 118,
+        "cholesterol": 254,
+        "weight_kg": 58.6,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-02-13",
+        "systolic_bp": 180,
+        "diastolic_bp": 87,
+        "heart_rate": 98,
+        "cholesterol": 255,
+        "weight_kg": 91.8,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-02-27",
+        "systolic_bp": 178,
+        "diastolic_bp": 80,
+        "heart_rate": 111,
+        "cholesterol": 277,
+        "weight_kg": 64.5,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-07-01",
+        "systolic_bp": 169,
+        "diastolic_bp": 71,
+        "heart_rate": 114,
+        "cholesterol": 275,
+        "weight_kg": 77.5,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-08-11",
+        "systolic_bp": 180,
+        "diastolic_bp": 88,
+        "heart_rate": 118,
+        "cholesterol": 252,
+        "weight_kg": 58.4,
+        "notes": "Glycemic & CV Risk Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 33.1,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2026-05-01"
+  },
+  {
+    "id": "CG-IN-0011",
+    "first_name": "Meera",
+    "last_name": "Banerjee",
+    "age": 78,
+    "sex": 0,
+    "blood_type": "B+",
+    "email": "meera.banerjee@medmail.in",
+    "phone": "+91 981472 4920",
+    "address": "Flat 419, Malabar Hill, Lucknow, Uttar Pradesh",
+    "insurance_id": "ABHA-UP-844261",
+    "cp": 2,
+    "trestbps": 123,
+    "chol": 211,
+    "fbs": 0,
+    "restecg": 0,
+    "thalach": 149,
+    "exang": 0,
+    "oldpeak": 0.4,
+    "slope": 1,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Ischemic Heart Disease"
+    ],
+    "medications": [],
+    "allergies": [
+      "Penicillin",
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 211,
+      "ldl": 149,
+      "hdl": 63,
+      "triglycerides": 250,
+      "fasting_glucose": 100,
+      "hba1c": 5.4,
+      "creatinine": 0.9,
+      "egfr": 66,
+      "bnp": 51,
+      "troponin": 0.018,
+      "crp": 1.9
+    },
+    "visit_history": [
+      {
+        "date": "2025-08-02",
+        "systolic_bp": 128,
+        "diastolic_bp": 82,
+        "heart_rate": 147,
+        "cholesterol": 196,
+        "weight_kg": 59.9,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2025-12-03",
+        "systolic_bp": 119,
+        "diastolic_bp": 78,
+        "heart_rate": 137,
+        "cholesterol": 218,
+        "weight_kg": 88.3,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-01-14",
+        "systolic_bp": 132,
+        "diastolic_bp": 80,
+        "heart_rate": 160,
+        "cholesterol": 228,
+        "weight_kg": 53.5,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-02-09",
+        "systolic_bp": 132,
+        "diastolic_bp": 71,
+        "heart_rate": 161,
+        "cholesterol": 203,
+        "weight_kg": 65.9,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-03-17",
+        "systolic_bp": 137,
+        "diastolic_bp": 83,
+        "heart_rate": 136,
+        "cholesterol": 223,
+        "weight_kg": 66.6,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-12",
+        "systolic_bp": 127,
+        "diastolic_bp": 88,
+        "heart_rate": 148,
+        "cholesterol": 210,
+        "weight_kg": 59.6,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-06-16",
+        "systolic_bp": 111,
+        "diastolic_bp": 92,
+        "heart_rate": 155,
+        "cholesterol": 210,
+        "weight_kg": 76.2,
+        "notes": "Lipid Profile & BP Evaluation"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 19.7,
+    "family_history_cvd": false,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-11-13"
+  },
+  {
+    "id": "CG-IN-0012",
+    "first_name": "Pooja",
+    "last_name": "Sen",
+    "age": 57,
+    "sex": 0,
+    "blood_type": "B+",
+    "email": "pooja.sen@medmail.in",
+    "phone": "+91 883361 7717",
+    "address": "Flat 177, Banjara Hills, New Delhi, Delhi",
+    "insurance_id": "ABHA-DL-786587",
+    "cp": 2,
+    "trestbps": 123,
+    "chol": 220,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 187,
+    "exang": 0,
+    "oldpeak": 1.2,
+    "slope": 0,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [],
+    "medications": [
+      "Amlodipine 5mg",
+      "Ramipril 5mg"
+    ],
+    "allergies": [
+      "ACE Inhibitors",
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      },
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      },
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 220,
+      "ldl": 86,
+      "hdl": 64,
+      "triglycerides": 241,
+      "fasting_glucose": 93,
+      "hba1c": 5.5,
+      "creatinine": 1.6,
+      "egfr": 106,
+      "bnp": 27,
+      "troponin": 0.021,
+      "crp": 1.4
+    },
+    "visit_history": [
+      {
+        "date": "2025-12-20",
+        "systolic_bp": 132,
+        "diastolic_bp": 93,
+        "heart_rate": 195,
+        "cholesterol": 211,
+        "weight_kg": 72.8,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-01-17",
+        "systolic_bp": 112,
+        "diastolic_bp": 78,
+        "heart_rate": 195,
+        "cholesterol": 232,
+        "weight_kg": 81.6,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-04-09",
+        "systolic_bp": 121,
+        "diastolic_bp": 95,
+        "heart_rate": 178,
+        "cholesterol": 217,
+        "weight_kg": 76.0,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-05-04",
+        "systolic_bp": 126,
+        "diastolic_bp": 79,
+        "heart_rate": 182,
+        "cholesterol": 237,
+        "weight_kg": 84.0,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-06-23",
+        "systolic_bp": 129,
+        "diastolic_bp": 86,
+        "heart_rate": 193,
+        "cholesterol": 233,
+        "weight_kg": 88.3,
+        "notes": "Annual Comprehensive Checkup"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 31.2,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2024-10-01"
+  },
+  {
+    "id": "CG-IN-0013",
+    "first_name": "Vikram",
+    "last_name": "Saxena",
+    "age": 69,
+    "sex": 1,
+    "blood_type": "AB+",
+    "email": "vikram.saxena@medmail.in",
+    "phone": "+91 992210 8237",
+    "address": "Flat 755, Malabar Hill, Pune, Maharashtra",
+    "insurance_id": "ABHA-MH-462351",
+    "cp": 3,
+    "trestbps": 129,
+    "chol": 195,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 182,
+    "exang": 1,
+    "oldpeak": 1.1,
+    "slope": 2,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Type 2 Diabetes Mellitus",
+      "Metabolic Syndrome"
+    ],
+    "medications": [
+      "Atorvastatin 20mg"
+    ],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 195,
+      "ldl": 133,
+      "hdl": 41,
+      "triglycerides": 149,
+      "fasting_glucose": 101,
+      "hba1c": 5.3,
+      "creatinine": 1.2,
+      "egfr": 51,
+      "bnp": 74,
+      "troponin": 0.032,
+      "crp": 1.8
+    },
+    "visit_history": [
+      {
+        "date": "2026-05-16",
+        "systolic_bp": 122,
+        "diastolic_bp": 70,
+        "heart_rate": 186,
+        "cholesterol": 201,
+        "weight_kg": 78.0,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-06-23",
+        "systolic_bp": 124,
+        "diastolic_bp": 84,
+        "heart_rate": 180,
+        "cholesterol": 213,
+        "weight_kg": 80.6,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-08-13",
+        "systolic_bp": 127,
+        "diastolic_bp": 93,
+        "heart_rate": 168,
+        "cholesterol": 195,
+        "weight_kg": 67.1,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 29.9,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2025-12-10"
+  },
+  {
+    "id": "CG-IN-0014",
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "age": 58,
+    "sex": 1,
+    "blood_type": "B+",
+    "email": "arjun.singh@medmail.in",
+    "phone": "+91 945951 7689",
+    "address": "Flat 147, Salt Lake Sector V, Kolkata, West Bengal",
+    "insurance_id": "ABHA-WB-222343",
+    "cp": 1,
+    "trestbps": 158,
+    "chol": 310,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 96,
+    "exang": 1,
+    "oldpeak": 3.7,
+    "slope": 0,
+    "ca": 3,
+    "thal": 3,
+    "conditions": [
+      "Peripheral Vascular Disease",
+      "Ischemic Heart Disease"
+    ],
+    "medications": [
+      "Metoprolol Succinate 50mg",
+      "Spironolactone 25mg",
+      "Glimepiride 1mg",
+      "Torsemide 10mg",
+      "Amlodipine 5mg",
+      "Telmisartan 40mg"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      },
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 310,
+      "ldl": 83,
+      "hdl": 46,
+      "triglycerides": 210,
+      "fasting_glucose": 73,
+      "hba1c": 5.3,
+      "creatinine": 1.6,
+      "egfr": 91,
+      "bnp": 432,
+      "troponin": 0.08,
+      "crp": 3.3
+    },
+    "visit_history": [
+      {
+        "date": "2025-10-15",
+        "systolic_bp": 167,
+        "diastolic_bp": 91,
+        "heart_rate": 102,
+        "cholesterol": 308,
+        "weight_kg": 76.6,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-01-29",
+        "systolic_bp": 171,
+        "diastolic_bp": 80,
+        "heart_rate": 81,
+        "cholesterol": 308,
+        "weight_kg": 74.5,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-02-16",
+        "systolic_bp": 169,
+        "diastolic_bp": 95,
+        "heart_rate": 91,
+        "cholesterol": 299,
+        "weight_kg": 71.7,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-02-20",
+        "systolic_bp": 170,
+        "diastolic_bp": 75,
+        "heart_rate": 108,
+        "cholesterol": 317,
+        "weight_kg": 92.6,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-03-31",
+        "systolic_bp": 162,
+        "diastolic_bp": 76,
+        "heart_rate": 107,
+        "cholesterol": 302,
+        "weight_kg": 62.8,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-06-19",
+        "systolic_bp": 152,
+        "diastolic_bp": 72,
+        "heart_rate": 106,
+        "cholesterol": 326,
+        "weight_kg": 88.8,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-07-23",
+        "systolic_bp": 169,
+        "diastolic_bp": 72,
+        "heart_rate": 83,
+        "cholesterol": 310,
+        "weight_kg": 65.7,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 24.1,
+    "family_history_cvd": false,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2026-03-24"
+  },
+  {
+    "id": "CG-IN-0015",
+    "first_name": "Kavita",
+    "last_name": "Deshmukh",
+    "age": 62,
+    "sex": 0,
+    "blood_type": "O-",
+    "email": "kavita.deshmukh@medmail.in",
+    "phone": "+91 911710 9543",
+    "address": "Flat 759, FC Road, Ahmedabad, Gujarat",
+    "insurance_id": "ABHA-GJ-416282",
+    "cp": 2,
+    "trestbps": 131,
+    "chol": 174,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 198,
+    "exang": 0,
+    "oldpeak": 0.1,
+    "slope": 0,
+    "ca": 1,
+    "thal": 2,
+    "conditions": [],
+    "medications": [
+      "Rosuvastatin 10mg",
+      "Glimepiride 1mg"
+    ],
+    "allergies": [
+      "ACE Inhibitors"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 174,
+      "ldl": 137,
+      "hdl": 39,
+      "triglycerides": 280,
+      "fasting_glucose": 76,
+      "hba1c": 5.2,
+      "creatinine": 1.5,
+      "egfr": 115,
+      "bnp": 28,
+      "troponin": 0.019,
+      "crp": 0.9
+    },
+    "visit_history": [
+      {
+        "date": "2025-08-20",
+        "systolic_bp": 129,
+        "diastolic_bp": 68,
+        "heart_rate": 188,
+        "cholesterol": 172,
+        "weight_kg": 54.2,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2025-09-05",
+        "systolic_bp": 119,
+        "diastolic_bp": 72,
+        "heart_rate": 183,
+        "cholesterol": 178,
+        "weight_kg": 85.2,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-01-17",
+        "systolic_bp": 123,
+        "diastolic_bp": 72,
+        "heart_rate": 195,
+        "cholesterol": 172,
+        "weight_kg": 85.5,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-03-08",
+        "systolic_bp": 145,
+        "diastolic_bp": 95,
+        "heart_rate": 190,
+        "cholesterol": 177,
+        "weight_kg": 84.5,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-05-06",
+        "systolic_bp": 123,
+        "diastolic_bp": 93,
+        "heart_rate": 195,
+        "cholesterol": 169,
+        "weight_kg": 54.9,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-05-14",
+        "systolic_bp": 121,
+        "diastolic_bp": 89,
+        "heart_rate": 189,
+        "cholesterol": 157,
+        "weight_kg": 54.1,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-06-19",
+        "systolic_bp": 139,
+        "diastolic_bp": 79,
+        "heart_rate": 184,
+        "cholesterol": 181,
+        "weight_kg": 63.6,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 20.4,
+    "family_history_cvd": false,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2025-04-21"
+  },
+  {
+    "id": "CG-IN-0016",
+    "first_name": "Aarti",
+    "last_name": "Pandey",
+    "age": 59,
+    "sex": 0,
+    "blood_type": "B+",
+    "email": "aarti.pandey@medmail.in",
+    "phone": "+91 941430 5381",
+    "address": "Flat 380, Brigade Road, Ahmedabad, Gujarat",
+    "insurance_id": "ABHA-GJ-130359",
+    "cp": 3,
+    "trestbps": 125,
+    "chol": 173,
+    "fbs": 1,
+    "restecg": 2,
+    "thalach": 146,
+    "exang": 0,
+    "oldpeak": 0.9,
+    "slope": 2,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Peripheral Vascular Disease",
+      "Metabolic Syndrome"
+    ],
+    "medications": [
+      "Atorvastatin 20mg"
+    ],
+    "allergies": [
+      "NSAIDs"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      },
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 173,
+      "ldl": 89,
+      "hdl": 62,
+      "triglycerides": 147,
+      "fasting_glucose": 183,
+      "hba1c": 6.2,
+      "creatinine": 1.5,
+      "egfr": 97,
+      "bnp": 29,
+      "troponin": 0.028,
+      "crp": 1.6
+    },
+    "visit_history": [
+      {
+        "date": "2025-12-10",
+        "systolic_bp": 132,
+        "diastolic_bp": 77,
+        "heart_rate": 142,
+        "cholesterol": 161,
+        "weight_kg": 76.3,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2025-12-13",
+        "systolic_bp": 124,
+        "diastolic_bp": 95,
+        "heart_rate": 152,
+        "cholesterol": 182,
+        "weight_kg": 88.5,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-03-30",
+        "systolic_bp": 130,
+        "diastolic_bp": 69,
+        "heart_rate": 149,
+        "cholesterol": 190,
+        "weight_kg": 75.6,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-05-18",
+        "systolic_bp": 123,
+        "diastolic_bp": 89,
+        "heart_rate": 139,
+        "cholesterol": 178,
+        "weight_kg": 92.1,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-05-29",
+        "systolic_bp": 115,
+        "diastolic_bp": 94,
+        "heart_rate": 133,
+        "cholesterol": 160,
+        "weight_kg": 70.1,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-07-25",
+        "systolic_bp": 139,
+        "diastolic_bp": 82,
+        "heart_rate": 143,
+        "cholesterol": 181,
+        "weight_kg": 82.6,
+        "notes": "Routine Clinical Monitoring"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 30.9,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2026-06-25"
+  },
+  {
+    "id": "CG-IN-0017",
+    "first_name": "Geeta",
+    "last_name": "Bhat",
+    "age": 37,
+    "sex": 0,
+    "blood_type": "A+",
+    "email": "geeta.bhat@medmail.in",
+    "phone": "+91 972180 7505",
+    "address": "Flat 547, Brigade Road, Kolkata, West Bengal",
+    "insurance_id": "ABHA-WB-878086",
+    "cp": 2,
+    "trestbps": 180,
+    "chol": 242,
+    "fbs": 0,
+    "restecg": 0,
+    "thalach": 100,
+    "exang": 1,
+    "oldpeak": 2.3,
+    "slope": 0,
+    "ca": 1,
+    "thal": 3,
+    "conditions": [
+      "Dyslipidemia",
+      "Peripheral Vascular Disease",
+      "Hypertension",
+      "Ischemic Heart Disease"
+    ],
+    "medications": [
+      "Atorvastatin 20mg",
+      "Amlodipine 5mg",
+      "Rosuvastatin 10mg",
+      "Spironolactone 25mg",
+      "Clopidogrel 75mg"
+    ],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)",
+      "NSAIDs"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      },
+      {
+        "gene": "NOS3",
+        "variant": "G894T",
+        "risk": "Coronary vasospasm & endothelial dysfunction"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 242,
+      "ldl": 70,
+      "hdl": 63,
+      "triglycerides": 281,
+      "fasting_glucose": 99,
+      "hba1c": 4.9,
+      "creatinine": 1.1,
+      "egfr": 79,
+      "bnp": 376,
+      "troponin": 0.141,
+      "crp": 8.6
+    },
+    "visit_history": [
+      {
+        "date": "2026-05-10",
+        "systolic_bp": 192,
+        "diastolic_bp": 72,
+        "heart_rate": 109,
+        "cholesterol": 240,
+        "weight_kg": 64.2,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-07-06",
+        "systolic_bp": 175,
+        "diastolic_bp": 80,
+        "heart_rate": 104,
+        "cholesterol": 227,
+        "weight_kg": 52.3,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-24",
+        "systolic_bp": 181,
+        "diastolic_bp": 71,
+        "heart_rate": 94,
+        "cholesterol": 255,
+        "weight_kg": 74.1,
+        "notes": "Glycemic & CV Risk Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 26.4,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2024-11-19"
+  },
+  {
+    "id": "CG-IN-0018",
+    "first_name": "Pradeep",
+    "last_name": "Hegde",
+    "age": 64,
+    "sex": 1,
+    "blood_type": "A+",
+    "email": "pradeep.hegde@medmail.in",
+    "phone": "+91 919307 7299",
+    "address": "Flat 561, Civil Lines, Chandigarh, Punjab",
+    "insurance_id": "ABHA-PB-585188",
+    "cp": 2,
+    "trestbps": 165,
+    "chol": 240,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 115,
+    "exang": 0,
+    "oldpeak": 4.6,
+    "slope": 1,
+    "ca": 2,
+    "thal": 2,
+    "conditions": [
+      "Peripheral Vascular Disease",
+      "Metabolic Syndrome",
+      "Type 2 Diabetes Mellitus",
+      "Atrial Fibrillation",
+      "Dyslipidemia"
+    ],
+    "medications": [
+      "Carvedilol 6.25mg",
+      "Metformin 500mg SR",
+      "Metoprolol Succinate 50mg"
+    ],
+    "allergies": [
+      "Aspirin",
+      "Penicillin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      },
+      {
+        "gene": "NOS3",
+        "variant": "G894T",
+        "risk": "Coronary vasospasm & endothelial dysfunction"
+      },
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 240,
+      "ldl": 109,
+      "hdl": 61,
+      "triglycerides": 205,
+      "fasting_glucose": 79,
+      "hba1c": 6.0,
+      "creatinine": 1.5,
+      "egfr": 59,
+      "bnp": 450,
+      "troponin": 0.196,
+      "crp": 10.2
+    },
+    "visit_history": [
+      {
+        "date": "2026-01-10",
+        "systolic_bp": 178,
+        "diastolic_bp": 76,
+        "heart_rate": 118,
+        "cholesterol": 225,
+        "weight_kg": 66.8,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-02-09",
+        "systolic_bp": 173,
+        "diastolic_bp": 78,
+        "heart_rate": 104,
+        "cholesterol": 250,
+        "weight_kg": 54.9,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-05-15",
+        "systolic_bp": 177,
+        "diastolic_bp": 88,
+        "heart_rate": 115,
+        "cholesterol": 251,
+        "weight_kg": 83.7,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-06-09",
+        "systolic_bp": 159,
+        "diastolic_bp": 73,
+        "heart_rate": 119,
+        "cholesterol": 231,
+        "weight_kg": 83.9,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-07-24",
+        "systolic_bp": 176,
+        "diastolic_bp": 94,
+        "heart_rate": 120,
+        "cholesterol": 231,
+        "weight_kg": 61.9,
+        "notes": "Lipid Profile & BP Evaluation"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 29.3,
+    "family_history_cvd": false,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2025-02-03"
+  },
+  {
+    "id": "CG-IN-0019",
+    "first_name": "Preeti",
+    "last_name": "Gupta",
+    "age": 31,
+    "sex": 0,
+    "blood_type": "B+",
+    "email": "preeti.gupta@medmail.in",
+    "phone": "+91 997172 3527",
+    "address": "Flat 810, Connaught Place, Pune, Maharashtra",
+    "insurance_id": "ABHA-MH-270128",
+    "cp": 2,
+    "trestbps": 181,
+    "chol": 279,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 97,
+    "exang": 1,
+    "oldpeak": 3.0,
+    "slope": 1,
+    "ca": 3,
+    "thal": 2,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Ischemic Heart Disease",
+      "Hypertension",
+      "Peripheral Vascular Disease"
+    ],
+    "medications": [
+      "Spironolactone 25mg",
+      "Glimepiride 1mg",
+      "Metformin 500mg SR",
+      "Atorvastatin 20mg",
+      "Ramipril 5mg"
+    ],
+    "allergies": [
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      },
+      {
+        "gene": "ACE",
+        "variant": "I/D polymorphism",
+        "risk": "Essential hypertension susceptibility"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 279,
+      "ldl": 79,
+      "hdl": 50,
+      "triglycerides": 306,
+      "fasting_glucose": 175,
+      "hba1c": 6.2,
+      "creatinine": 1.5,
+      "egfr": 54,
+      "bnp": 458,
+      "troponin": 0.101,
+      "crp": 9.5
+    },
+    "visit_history": [
+      {
+        "date": "2025-12-23",
+        "systolic_bp": 180,
+        "diastolic_bp": 68,
+        "heart_rate": 93,
+        "cholesterol": 280,
+        "weight_kg": 59.6,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2025-12-31",
+        "systolic_bp": 193,
+        "diastolic_bp": 83,
+        "heart_rate": 88,
+        "cholesterol": 275,
+        "weight_kg": 94.0,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-02-22",
+        "systolic_bp": 173,
+        "diastolic_bp": 89,
+        "heart_rate": 104,
+        "cholesterol": 294,
+        "weight_kg": 55.9,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-06-25",
+        "systolic_bp": 188,
+        "diastolic_bp": 90,
+        "heart_rate": 84,
+        "cholesterol": 280,
+        "weight_kg": 75.5,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-08-10",
+        "systolic_bp": 187,
+        "diastolic_bp": 89,
+        "heart_rate": 86,
+        "cholesterol": 283,
+        "weight_kg": 65.0,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 31.6,
+    "family_history_cvd": true,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2026-05-18"
+  },
+  {
+    "id": "CG-IN-0020",
+    "first_name": "Tarun",
+    "last_name": "Chauhan",
+    "age": 51,
+    "sex": 1,
+    "blood_type": "A+",
+    "email": "tarun.chauhan@medmail.in",
+    "phone": "+91 943273 8685",
+    "address": "Flat 182, Banjara Hills, Hyderabad, Telangana",
+    "insurance_id": "ABHA-TS-570392",
+    "cp": 2,
+    "trestbps": 133,
+    "chol": 184,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 176,
+    "exang": 0,
+    "oldpeak": 1.4,
+    "slope": 1,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Obstructive Sleep Apnea"
+    ],
+    "medications": [
+      "Losartan 50mg"
+    ],
+    "allergies": [
+      "Aspirin",
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 184,
+      "ldl": 117,
+      "hdl": 46,
+      "triglycerides": 97,
+      "fasting_glucose": 92,
+      "hba1c": 5.5,
+      "creatinine": 1.5,
+      "egfr": 92,
+      "bnp": 33,
+      "troponin": 0.009,
+      "crp": 1.0
+    },
+    "visit_history": [
+      {
+        "date": "2026-01-16",
+        "systolic_bp": 122,
+        "diastolic_bp": 80,
+        "heart_rate": 177,
+        "cholesterol": 189,
+        "weight_kg": 61.9,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-02-20",
+        "systolic_bp": 134,
+        "diastolic_bp": 70,
+        "heart_rate": 168,
+        "cholesterol": 194,
+        "weight_kg": 89.2,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-05-06",
+        "systolic_bp": 124,
+        "diastolic_bp": 77,
+        "heart_rate": 163,
+        "cholesterol": 176,
+        "weight_kg": 63.5,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-06-21",
+        "systolic_bp": 129,
+        "diastolic_bp": 69,
+        "heart_rate": 181,
+        "cholesterol": 196,
+        "weight_kg": 88.7,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 23.3,
+    "family_history_cvd": true,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2026-03-10"
+  },
+  {
+    "id": "CG-IN-0021",
+    "first_name": "Rahul",
+    "last_name": "Gupta",
+    "age": 43,
+    "sex": 1,
+    "blood_type": "AB-",
+    "email": "rahul.gupta@medmail.in",
+    "phone": "+91 947553 8204",
+    "address": "Flat 292, Linking Road, Mumbai, Maharashtra",
+    "insurance_id": "ABHA-MH-505426",
+    "cp": 3,
+    "trestbps": 134,
+    "chol": 163,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 149,
+    "exang": 1,
+    "oldpeak": 0.7,
+    "slope": 1,
+    "ca": 0,
+    "thal": 1,
+    "conditions": [
+      "Hypertension",
+      "Ischemic Heart Disease"
+    ],
+    "medications": [],
+    "allergies": [
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 163,
+      "ldl": 102,
+      "hdl": 34,
+      "triglycerides": 282,
+      "fasting_glucose": 84,
+      "hba1c": 5.0,
+      "creatinine": 1.6,
+      "egfr": 56,
+      "bnp": 57,
+      "troponin": 0.013,
+      "crp": 2.1
+    },
+    "visit_history": [
+      {
+        "date": "2025-08-22",
+        "systolic_bp": 146,
+        "diastolic_bp": 82,
+        "heart_rate": 135,
+        "cholesterol": 163,
+        "weight_kg": 60.5,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2025-11-30",
+        "systolic_bp": 144,
+        "diastolic_bp": 83,
+        "heart_rate": 154,
+        "cholesterol": 156,
+        "weight_kg": 86.1,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-01-07",
+        "systolic_bp": 132,
+        "diastolic_bp": 77,
+        "heart_rate": 150,
+        "cholesterol": 170,
+        "weight_kg": 93.5,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-02-06",
+        "systolic_bp": 126,
+        "diastolic_bp": 69,
+        "heart_rate": 145,
+        "cholesterol": 179,
+        "weight_kg": 66.2,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-03-03",
+        "systolic_bp": 122,
+        "diastolic_bp": 79,
+        "heart_rate": 159,
+        "cholesterol": 149,
+        "weight_kg": 66.5,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-05-23",
+        "systolic_bp": 137,
+        "diastolic_bp": 69,
+        "heart_rate": 154,
+        "cholesterol": 169,
+        "weight_kg": 93.2,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-23",
+        "systolic_bp": 124,
+        "diastolic_bp": 84,
+        "heart_rate": 151,
+        "cholesterol": 177,
+        "weight_kg": 85.0,
+        "notes": "Cardiology OPD Follow-up"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 29.9,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2026-04-08"
+  },
+  {
+    "id": "CG-IN-0022",
+    "first_name": "Alok",
+    "last_name": "Banerjee",
+    "age": 33,
+    "sex": 1,
+    "blood_type": "B+",
+    "email": "alok.banerjee@medmail.in",
+    "phone": "+91 915757 5914",
+    "address": "Flat 829, Indiranagar, New Delhi, Delhi",
+    "insurance_id": "ABHA-DL-992717",
+    "cp": 2,
+    "trestbps": 146,
+    "chol": 255,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 115,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 2,
+    "ca": 2,
+    "thal": 3,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Coronary Artery Disease",
+      "Hypertension",
+      "Chronic Kidney Disease",
+      "Ischemic Heart Disease"
+    ],
+    "medications": [
+      "Spironolactone 25mg",
+      "Clopidogrel 75mg",
+      "Metformin 500mg SR"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 255,
+      "ldl": 127,
+      "hdl": 43,
+      "triglycerides": 320,
+      "fasting_glucose": 100,
+      "hba1c": 5.6,
+      "creatinine": 1.5,
+      "egfr": 90,
+      "bnp": 461,
+      "troponin": 0.103,
+      "crp": 3.4
+    },
+    "visit_history": [
+      {
+        "date": "2025-09-18",
+        "systolic_bp": 143,
+        "diastolic_bp": 90,
+        "heart_rate": 115,
+        "cholesterol": 249,
+        "weight_kg": 57.2,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2025-11-05",
+        "systolic_bp": 137,
+        "diastolic_bp": 76,
+        "heart_rate": 124,
+        "cholesterol": 253,
+        "weight_kg": 81.6,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-02-28",
+        "systolic_bp": 137,
+        "diastolic_bp": 68,
+        "heart_rate": 123,
+        "cholesterol": 248,
+        "weight_kg": 73.0,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-03-25",
+        "systolic_bp": 138,
+        "diastolic_bp": 84,
+        "heart_rate": 111,
+        "cholesterol": 262,
+        "weight_kg": 65.2,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-04-25",
+        "systolic_bp": 138,
+        "diastolic_bp": 89,
+        "heart_rate": 114,
+        "cholesterol": 260,
+        "weight_kg": 67.6,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-08-13",
+        "systolic_bp": 138,
+        "diastolic_bp": 70,
+        "heart_rate": 107,
+        "cholesterol": 260,
+        "weight_kg": 67.2,
+        "notes": "Cardiology OPD Follow-up"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 33.4,
+    "family_history_cvd": true,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2025-06-26"
+  },
+  {
+    "id": "CG-IN-0023",
+    "first_name": "Sunita",
+    "last_name": "Chopra",
+    "age": 35,
+    "sex": 0,
+    "blood_type": "AB+",
+    "email": "sunita.chopra@medmail.in",
+    "phone": "+91 881496 9159",
+    "address": "Flat 758, Linking Road, New Delhi, Delhi",
+    "insurance_id": "ABHA-DL-757629",
+    "cp": 3,
+    "trestbps": 106,
+    "chol": 201,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 177,
+    "exang": 0,
+    "oldpeak": 0.7,
+    "slope": 2,
+    "ca": 1,
+    "thal": 1,
+    "conditions": [
+      "Metabolic Syndrome"
+    ],
+    "medications": [
+      "Ramipril 5mg"
+    ],
+    "allergies": [
+      "Sulphonamides",
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      },
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 201,
+      "ldl": 175,
+      "hdl": 33,
+      "triglycerides": 110,
+      "fasting_glucose": 74,
+      "hba1c": 5.6,
+      "creatinine": 1.5,
+      "egfr": 83,
+      "bnp": 41,
+      "troponin": 0.028,
+      "crp": 1.3
+    },
+    "visit_history": [
+      {
+        "date": "2025-10-22",
+        "systolic_bp": 111,
+        "diastolic_bp": 70,
+        "heart_rate": 178,
+        "cholesterol": 193,
+        "weight_kg": 76.9,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-01-09",
+        "systolic_bp": 115,
+        "diastolic_bp": 87,
+        "heart_rate": 185,
+        "cholesterol": 204,
+        "weight_kg": 87.4,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-04-12",
+        "systolic_bp": 102,
+        "diastolic_bp": 74,
+        "heart_rate": 182,
+        "cholesterol": 218,
+        "weight_kg": 63.5,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-04-29",
+        "systolic_bp": 99,
+        "diastolic_bp": 73,
+        "heart_rate": 172,
+        "cholesterol": 197,
+        "weight_kg": 66.5,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-06-25",
+        "systolic_bp": 107,
+        "diastolic_bp": 84,
+        "heart_rate": 189,
+        "cholesterol": 186,
+        "weight_kg": 86.9,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-07-03",
+        "systolic_bp": 110,
+        "diastolic_bp": 79,
+        "heart_rate": 166,
+        "cholesterol": 218,
+        "weight_kg": 78.9,
+        "notes": "Lipid Profile & BP Evaluation"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 26.7,
+    "family_history_cvd": true,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2025-08-31"
+  },
+  {
+    "id": "CG-IN-0024",
+    "first_name": "Vijay",
+    "last_name": "Patel",
+    "age": 32,
+    "sex": 1,
+    "blood_type": "A+",
+    "email": "vijay.patel@medmail.in",
+    "phone": "+91 918710 5681",
+    "address": "Flat 211, Banjara Hills, New Delhi, Delhi",
+    "insurance_id": "ABHA-DL-662761",
+    "cp": 3,
+    "trestbps": 134,
+    "chol": 181,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 163,
+    "exang": 0,
+    "oldpeak": 0.4,
+    "slope": 2,
+    "ca": 1,
+    "thal": 2,
+    "conditions": [
+      "Obstructive Sleep Apnea"
+    ],
+    "medications": [],
+    "allergies": [
+      "ACE Inhibitors"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 181,
+      "ldl": 133,
+      "hdl": 33,
+      "triglycerides": 113,
+      "fasting_glucose": 97,
+      "hba1c": 5.2,
+      "creatinine": 1.7,
+      "egfr": 77,
+      "bnp": 60,
+      "troponin": 0.006,
+      "crp": 1.0
+    },
+    "visit_history": [
+      {
+        "date": "2026-04-24",
+        "systolic_bp": 135,
+        "diastolic_bp": 75,
+        "heart_rate": 175,
+        "cholesterol": 173,
+        "weight_kg": 86.2,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-13",
+        "systolic_bp": 146,
+        "diastolic_bp": 73,
+        "heart_rate": 163,
+        "cholesterol": 195,
+        "weight_kg": 71.6,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-29",
+        "systolic_bp": 136,
+        "diastolic_bp": 75,
+        "heart_rate": 152,
+        "cholesterol": 169,
+        "weight_kg": 54.1,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 21.5,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2024-05-10"
+  },
+  {
+    "id": "CG-IN-0025",
+    "first_name": "Aarav",
+    "last_name": "Deshmukh",
+    "age": 51,
+    "sex": 1,
+    "blood_type": "B-",
+    "email": "aarav.deshmukh@medmail.in",
+    "phone": "+91 942020 3262",
+    "address": "Flat 675, Salt Lake Sector V, Mumbai, Maharashtra",
+    "insurance_id": "ABHA-MH-643878",
+    "cp": 3,
+    "trestbps": 128,
+    "chol": 225,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 160,
+    "exang": 0,
+    "oldpeak": 0.7,
+    "slope": 0,
+    "ca": 1,
+    "thal": 2,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Ischemic Heart Disease"
+    ],
+    "medications": [],
+    "allergies": [
+      "ACE Inhibitors",
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 225,
+      "ldl": 74,
+      "hdl": 39,
+      "triglycerides": 138,
+      "fasting_glucose": 77,
+      "hba1c": 7.4,
+      "creatinine": 1.1,
+      "egfr": 102,
+      "bnp": 41,
+      "troponin": 0.017,
+      "crp": 2.0
+    },
+    "visit_history": [
+      {
+        "date": "2025-08-21",
+        "systolic_bp": 131,
+        "diastolic_bp": 73,
+        "heart_rate": 161,
+        "cholesterol": 231,
+        "weight_kg": 58.2,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2025-09-07",
+        "systolic_bp": 141,
+        "diastolic_bp": 92,
+        "heart_rate": 163,
+        "cholesterol": 243,
+        "weight_kg": 61.6,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2025-12-12",
+        "systolic_bp": 134,
+        "diastolic_bp": 77,
+        "heart_rate": 170,
+        "cholesterol": 208,
+        "weight_kg": 77.1,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-02-15",
+        "systolic_bp": 131,
+        "diastolic_bp": 94,
+        "heart_rate": 145,
+        "cholesterol": 230,
+        "weight_kg": 65.9,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-05-12",
+        "systolic_bp": 132,
+        "diastolic_bp": 82,
+        "heart_rate": 149,
+        "cholesterol": 239,
+        "weight_kg": 57.9,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-17",
+        "systolic_bp": 128,
+        "diastolic_bp": 87,
+        "heart_rate": 168,
+        "cholesterol": 226,
+        "weight_kg": 76.9,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-07-14",
+        "systolic_bp": 128,
+        "diastolic_bp": 84,
+        "heart_rate": 146,
+        "cholesterol": 209,
+        "weight_kg": 53.6,
+        "notes": "Routine Clinical Monitoring"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 34.5,
+    "family_history_cvd": false,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2025-08-14"
+  },
+  {
+    "id": "CG-IN-0026",
+    "first_name": "Indira",
+    "last_name": "Mukherjee",
+    "age": 57,
+    "sex": 0,
+    "blood_type": "O-",
+    "email": "indira.mukherjee@medmail.in",
+    "phone": "+91 913587 7666",
+    "address": "Flat 589, Indiranagar, Pune, Maharashtra",
+    "insurance_id": "ABHA-MH-784607",
+    "cp": 1,
+    "trestbps": 189,
+    "chol": 302,
+    "fbs": 1,
+    "restecg": 2,
+    "thalach": 134,
+    "exang": 1,
+    "oldpeak": 4.7,
+    "slope": 1,
+    "ca": 1,
+    "thal": 3,
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Ischemic Heart Disease",
+      "Coronary Artery Disease",
+      "Dyslipidemia"
+    ],
+    "medications": [
+      "Atorvastatin 20mg",
+      "Torsemide 10mg",
+      "Spironolactone 25mg",
+      "Losartan 50mg"
+    ],
+    "allergies": [
+      "Statins",
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "ACE",
+        "variant": "I/D polymorphism",
+        "risk": "Essential hypertension susceptibility"
+      },
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 302,
+      "ldl": 151,
+      "hdl": 46,
+      "triglycerides": 103,
+      "fasting_glucose": 87,
+      "hba1c": 7.3,
+      "creatinine": 1.4,
+      "egfr": 62,
+      "bnp": 468,
+      "troponin": 0.179,
+      "crp": 2.8
+    },
+    "visit_history": [
+      {
+        "date": "2026-05-20",
+        "systolic_bp": 180,
+        "diastolic_bp": 87,
+        "heart_rate": 142,
+        "cholesterol": 299,
+        "weight_kg": 62.2,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-06-14",
+        "systolic_bp": 183,
+        "diastolic_bp": 94,
+        "heart_rate": 136,
+        "cholesterol": 301,
+        "weight_kg": 91.2,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-28",
+        "systolic_bp": 199,
+        "diastolic_bp": 70,
+        "heart_rate": 130,
+        "cholesterol": 312,
+        "weight_kg": 79.6,
+        "notes": "Annual Comprehensive Checkup"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 22.5,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2025-09-12"
+  },
+  {
+    "id": "CG-IN-0027",
+    "first_name": "Sneha",
+    "last_name": "Sen",
+    "age": 77,
+    "sex": 0,
+    "blood_type": "B+",
+    "email": "sneha.sen@medmail.in",
+    "phone": "+91 977021 4618",
+    "address": "Flat 590, Linking Road, Kochi, Kerala",
+    "insurance_id": "ABHA-KL-329772",
+    "cp": 1,
+    "trestbps": 107,
+    "chol": 177,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 168,
+    "exang": 0,
+    "oldpeak": 0.2,
+    "slope": 0,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [],
+    "medications": [
+      "Aspirin 75mg",
+      "Amlodipine 5mg"
+    ],
+    "allergies": [
+      "ACE Inhibitors"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      },
+      {
+        "gene": "NOS3",
+        "variant": "G894T",
+        "risk": "Coronary vasospasm & endothelial dysfunction"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 177,
+      "ldl": 158,
+      "hdl": 47,
+      "triglycerides": 105,
+      "fasting_glucose": 79,
+      "hba1c": 5.2,
+      "creatinine": 0.9,
+      "egfr": 114,
+      "bnp": 54,
+      "troponin": 0.026,
+      "crp": 1.7
+    },
+    "visit_history": [
+      {
+        "date": "2025-10-25",
+        "systolic_bp": 104,
+        "diastolic_bp": 86,
+        "heart_rate": 176,
+        "cholesterol": 195,
+        "weight_kg": 52.5,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2025-12-01",
+        "systolic_bp": 102,
+        "diastolic_bp": 68,
+        "heart_rate": 161,
+        "cholesterol": 183,
+        "weight_kg": 61.9,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-03-04",
+        "systolic_bp": 105,
+        "diastolic_bp": 93,
+        "heart_rate": 162,
+        "cholesterol": 195,
+        "weight_kg": 80.3,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-03-06",
+        "systolic_bp": 107,
+        "diastolic_bp": 89,
+        "heart_rate": 156,
+        "cholesterol": 170,
+        "weight_kg": 93.2,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-03-19",
+        "systolic_bp": 114,
+        "diastolic_bp": 95,
+        "heart_rate": 173,
+        "cholesterol": 184,
+        "weight_kg": 86.7,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-30",
+        "systolic_bp": 100,
+        "diastolic_bp": 91,
+        "heart_rate": 167,
+        "cholesterol": 175,
+        "weight_kg": 82.2,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-07-15",
+        "systolic_bp": 99,
+        "diastolic_bp": 95,
+        "heart_rate": 169,
+        "cholesterol": 188,
+        "weight_kg": 63.5,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 26.3,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2025-05-02"
+  },
+  {
+    "id": "CG-IN-0028",
+    "first_name": "Anand",
+    "last_name": "Chopra",
+    "age": 76,
+    "sex": 1,
+    "blood_type": "B+",
+    "email": "anand.chopra@medmail.in",
+    "phone": "+91 913178 6697",
+    "address": "Flat 651, Malabar Hill, Chandigarh, Punjab",
+    "insurance_id": "ABHA-PB-224395",
+    "cp": 1,
+    "trestbps": 155,
+    "chol": 387,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 150,
+    "exang": 1,
+    "oldpeak": 3.3,
+    "slope": 0,
+    "ca": 3,
+    "thal": 2,
+    "conditions": [
+      "Ischemic Heart Disease",
+      "Obstructive Sleep Apnea"
+    ],
+    "medications": [
+      "Rosuvastatin 10mg",
+      "Atorvastatin 20mg",
+      "Spironolactone 25mg",
+      "Metoprolol Succinate 50mg"
+    ],
+    "allergies": [
+      "Sulphonamides",
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      },
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 387,
+      "ldl": 168,
+      "hdl": 58,
+      "triglycerides": 185,
+      "fasting_glucose": 96,
+      "hba1c": 5.2,
+      "creatinine": 1.6,
+      "egfr": 98,
+      "bnp": 312,
+      "troponin": 0.054,
+      "crp": 11.2
+    },
+    "visit_history": [
+      {
+        "date": "2026-04-15",
+        "systolic_bp": 158,
+        "diastolic_bp": 69,
+        "heart_rate": 144,
+        "cholesterol": 395,
+        "weight_kg": 59.6,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-06-01",
+        "systolic_bp": 156,
+        "diastolic_bp": 79,
+        "heart_rate": 157,
+        "cholesterol": 373,
+        "weight_kg": 74.7,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-07-09",
+        "systolic_bp": 155,
+        "diastolic_bp": 76,
+        "heart_rate": 161,
+        "cholesterol": 369,
+        "weight_kg": 83.3,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-07-14",
+        "systolic_bp": 156,
+        "diastolic_bp": 82,
+        "heart_rate": 153,
+        "cholesterol": 372,
+        "weight_kg": 75.5,
+        "notes": "Glycemic & CV Risk Assessment"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 27.4,
+    "family_history_cvd": true,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2026-06-28"
+  },
+  {
+    "id": "CG-IN-0029",
+    "first_name": "Preeti",
+    "last_name": "Bhat",
+    "age": 47,
+    "sex": 0,
+    "blood_type": "A-",
+    "email": "preeti.bhat@medmail.in",
+    "phone": "+91 995177 4331",
+    "address": "Flat 561, Indiranagar, Lucknow, Uttar Pradesh",
+    "insurance_id": "ABHA-UP-446305",
+    "cp": 1,
+    "trestbps": 129,
+    "chol": 184,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 157,
+    "exang": 0,
+    "oldpeak": 0.2,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "conditions": [],
+    "medications": [
+      "Ramipril 5mg",
+      "Aspirin 75mg"
+    ],
+    "allergies": [
+      "NSAIDs"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 184,
+      "ldl": 100,
+      "hdl": 46,
+      "triglycerides": 166,
+      "fasting_glucose": 81,
+      "hba1c": 5.4,
+      "creatinine": 1.6,
+      "egfr": 102,
+      "bnp": 68,
+      "troponin": 0.022,
+      "crp": 0.7
+    },
+    "visit_history": [
+      {
+        "date": "2025-07-23",
+        "systolic_bp": 130,
+        "diastolic_bp": 81,
+        "heart_rate": 146,
+        "cholesterol": 185,
+        "weight_kg": 67.8,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2025-10-02",
+        "systolic_bp": 132,
+        "diastolic_bp": 69,
+        "heart_rate": 153,
+        "cholesterol": 190,
+        "weight_kg": 85.0,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-01-17",
+        "systolic_bp": 118,
+        "diastolic_bp": 85,
+        "heart_rate": 160,
+        "cholesterol": 177,
+        "weight_kg": 78.3,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-03-03",
+        "systolic_bp": 126,
+        "diastolic_bp": 96,
+        "heart_rate": 146,
+        "cholesterol": 199,
+        "weight_kg": 61.3,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-05-20",
+        "systolic_bp": 133,
+        "diastolic_bp": 77,
+        "heart_rate": 149,
+        "cholesterol": 202,
+        "weight_kg": 65.4,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-21",
+        "systolic_bp": 131,
+        "diastolic_bp": 75,
+        "heart_rate": 159,
+        "cholesterol": 179,
+        "weight_kg": 83.7,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-08-13",
+        "systolic_bp": 131,
+        "diastolic_bp": 87,
+        "heart_rate": 163,
+        "cholesterol": 169,
+        "weight_kg": 62.3,
+        "notes": "Cardiology OPD Follow-up"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 20.9,
+    "family_history_cvd": true,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2026-05-10"
+  },
+  {
+    "id": "CG-IN-0030",
+    "first_name": "Tarun",
+    "last_name": "Banerjee",
+    "age": 52,
+    "sex": 1,
+    "blood_type": "B+",
+    "email": "tarun.banerjee@medmail.in",
+    "phone": "+91 881794 1104",
+    "address": "Flat 746, MG Road, Kochi, Kerala",
+    "insurance_id": "ABHA-KL-532424",
+    "cp": 2,
+    "trestbps": 117,
+    "chol": 182,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 172,
+    "exang": 0,
+    "oldpeak": 1.3,
+    "slope": 0,
+    "ca": 0,
+    "thal": 1,
+    "conditions": [
+      "Peripheral Vascular Disease",
+      "Atrial Fibrillation"
+    ],
+    "medications": [],
+    "allergies": [
+      "NSAIDs",
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      },
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 182,
+      "ldl": 91,
+      "hdl": 40,
+      "triglycerides": 274,
+      "fasting_glucose": 106,
+      "hba1c": 5.2,
+      "creatinine": 1.6,
+      "egfr": 57,
+      "bnp": 82,
+      "troponin": 0.006,
+      "crp": 2.2
+    },
+    "visit_history": [
+      {
+        "date": "2025-12-18",
+        "systolic_bp": 129,
+        "diastolic_bp": 94,
+        "heart_rate": 172,
+        "cholesterol": 195,
+        "weight_kg": 71.4,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-01-03",
+        "systolic_bp": 112,
+        "diastolic_bp": 80,
+        "heart_rate": 175,
+        "cholesterol": 179,
+        "weight_kg": 73.0,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-03-26",
+        "systolic_bp": 105,
+        "diastolic_bp": 76,
+        "heart_rate": 174,
+        "cholesterol": 190,
+        "weight_kg": 64.4,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-05-11",
+        "systolic_bp": 116,
+        "diastolic_bp": 78,
+        "heart_rate": 170,
+        "cholesterol": 166,
+        "weight_kg": 75.6,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-05-13",
+        "systolic_bp": 108,
+        "diastolic_bp": 93,
+        "heart_rate": 180,
+        "cholesterol": 194,
+        "weight_kg": 84.0,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-07-12",
+        "systolic_bp": 125,
+        "diastolic_bp": 79,
+        "heart_rate": 166,
+        "cholesterol": 180,
+        "weight_kg": 67.1,
+        "notes": "Annual Comprehensive Checkup"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 20.5,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-11-20"
+  },
+  {
+    "id": "CG-IN-0031",
+    "first_name": "Aarav",
+    "last_name": "Banerjee",
+    "age": 51,
+    "sex": 1,
+    "blood_type": "O+",
+    "email": "aarav.banerjee@medmail.in",
+    "phone": "+91 917375 9856",
+    "address": "Flat 874, Jayanagar 4th Block, Chandigarh, Punjab",
+    "insurance_id": "ABHA-PB-447843",
+    "cp": 1,
+    "trestbps": 135,
+    "chol": 217,
+    "fbs": 1,
+    "restecg": 2,
+    "thalach": 143,
+    "exang": 1,
+    "oldpeak": 0.8,
+    "slope": 0,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Type 2 Diabetes Mellitus"
+    ],
+    "medications": [],
+    "allergies": [
+      "Aspirin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 217,
+      "ldl": 92,
+      "hdl": 52,
+      "triglycerides": 94,
+      "fasting_glucose": 101,
+      "hba1c": 7.9,
+      "creatinine": 1.5,
+      "egfr": 100,
+      "bnp": 24,
+      "troponin": 0.014,
+      "crp": 1.6
+    },
+    "visit_history": [
+      {
+        "date": "2025-09-30",
+        "systolic_bp": 126,
+        "diastolic_bp": 96,
+        "heart_rate": 144,
+        "cholesterol": 201,
+        "weight_kg": 61.7,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2025-11-09",
+        "systolic_bp": 124,
+        "diastolic_bp": 70,
+        "heart_rate": 149,
+        "cholesterol": 216,
+        "weight_kg": 89.8,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-02-13",
+        "systolic_bp": 125,
+        "diastolic_bp": 83,
+        "heart_rate": 155,
+        "cholesterol": 226,
+        "weight_kg": 79.1,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-04-09",
+        "systolic_bp": 135,
+        "diastolic_bp": 80,
+        "heart_rate": 140,
+        "cholesterol": 234,
+        "weight_kg": 72.0,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-04-29",
+        "systolic_bp": 144,
+        "diastolic_bp": 94,
+        "heart_rate": 155,
+        "cholesterol": 204,
+        "weight_kg": 79.5,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-05-25",
+        "systolic_bp": 135,
+        "diastolic_bp": 82,
+        "heart_rate": 146,
+        "cholesterol": 214,
+        "weight_kg": 93.6,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-07-13",
+        "systolic_bp": 131,
+        "diastolic_bp": 94,
+        "heart_rate": 139,
+        "cholesterol": 216,
+        "weight_kg": 85.4,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 21.6,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-02-04"
+  },
+  {
+    "id": "CG-IN-0032",
+    "first_name": "Arjun",
+    "last_name": "Rao",
+    "age": 31,
+    "sex": 1,
+    "blood_type": "AB+",
+    "email": "arjun.rao@medmail.in",
+    "phone": "+91 993274 5405",
+    "address": "Flat 605, Malabar Hill, Hyderabad, Telangana",
+    "insurance_id": "ABHA-TS-415759",
+    "cp": 1,
+    "trestbps": 178,
+    "chol": 387,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 120,
+    "exang": 0,
+    "oldpeak": 2.6,
+    "slope": 1,
+    "ca": 2,
+    "thal": 3,
+    "conditions": [
+      "Dyslipidemia",
+      "Metabolic Syndrome",
+      "Type 2 Diabetes Mellitus"
+    ],
+    "medications": [
+      "Ramipril 5mg",
+      "Torsemide 10mg",
+      "Amlodipine 5mg",
+      "Metoprolol Succinate 50mg",
+      "Atorvastatin 20mg"
+    ],
+    "allergies": [
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 387,
+      "ldl": 107,
+      "hdl": 58,
+      "triglycerides": 189,
+      "fasting_glucose": 77,
+      "hba1c": 5.4,
+      "creatinine": 1.3,
+      "egfr": 81,
+      "bnp": 412,
+      "troponin": 0.134,
+      "crp": 8.8
+    },
+    "visit_history": [
+      {
+        "date": "2026-04-10",
+        "systolic_bp": 177,
+        "diastolic_bp": 85,
+        "heart_rate": 107,
+        "cholesterol": 389,
+        "weight_kg": 88.3,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-04-12",
+        "systolic_bp": 180,
+        "diastolic_bp": 85,
+        "heart_rate": 122,
+        "cholesterol": 401,
+        "weight_kg": 69.1,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-05-16",
+        "systolic_bp": 177,
+        "diastolic_bp": 92,
+        "heart_rate": 113,
+        "cholesterol": 375,
+        "weight_kg": 57.6,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-06-29",
+        "systolic_bp": 178,
+        "diastolic_bp": 78,
+        "heart_rate": 116,
+        "cholesterol": 375,
+        "weight_kg": 55.8,
+        "notes": "Glycemic & CV Risk Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 20.4,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2025-04-26"
+  },
+  {
+    "id": "CG-IN-0033",
+    "first_name": "Manish",
+    "last_name": "Verma",
+    "age": 58,
+    "sex": 1,
+    "blood_type": "O+",
+    "email": "manish.verma@medmail.in",
+    "phone": "+91 918851 7566",
+    "address": "Flat 657, Anna Salai, Pune, Maharashtra",
+    "insurance_id": "ABHA-MH-660324",
+    "cp": 2,
+    "trestbps": 136,
+    "chol": 180,
+    "fbs": 1,
+    "restecg": 2,
+    "thalach": 171,
+    "exang": 0,
+    "oldpeak": 0.4,
+    "slope": 2,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Peripheral Vascular Disease"
+    ],
+    "medications": [
+      "Telmisartan 40mg"
+    ],
+    "allergies": [
+      "ACE Inhibitors",
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      },
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      },
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 180,
+      "ldl": 156,
+      "hdl": 63,
+      "triglycerides": 125,
+      "fasting_glucose": 156,
+      "hba1c": 6.9,
+      "creatinine": 1.0,
+      "egfr": 69,
+      "bnp": 69,
+      "troponin": 0.029,
+      "crp": 0.6
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-10",
+        "systolic_bp": 138,
+        "diastolic_bp": 93,
+        "heart_rate": 165,
+        "cholesterol": 166,
+        "weight_kg": 86.4,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-03-23",
+        "systolic_bp": 141,
+        "diastolic_bp": 73,
+        "heart_rate": 177,
+        "cholesterol": 197,
+        "weight_kg": 53.1,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-05-31",
+        "systolic_bp": 136,
+        "diastolic_bp": 76,
+        "heart_rate": 182,
+        "cholesterol": 187,
+        "weight_kg": 67.3,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-07-21",
+        "systolic_bp": 134,
+        "diastolic_bp": 77,
+        "heart_rate": 179,
+        "cholesterol": 193,
+        "weight_kg": 92.6,
+        "notes": "Post-Stress Test Review"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 31.4,
+    "family_history_cvd": false,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2026-03-12"
+  },
+  {
+    "id": "CG-IN-0034",
+    "first_name": "Vandana",
+    "last_name": "Kulkarni",
+    "age": 70,
+    "sex": 0,
+    "blood_type": "O+",
+    "email": "vandana.kulkarni@medmail.in",
+    "phone": "+91 977985 8570",
+    "address": "Flat 745, Jayanagar 4th Block, New Delhi, Delhi",
+    "insurance_id": "ABHA-DL-343118",
+    "cp": 2,
+    "trestbps": 130,
+    "chol": 197,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 192,
+    "exang": 0,
+    "oldpeak": 0.0,
+    "slope": 1,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Ischemic Heart Disease",
+      "Metabolic Syndrome"
+    ],
+    "medications": [
+      "Rosuvastatin 10mg",
+      "Ramipril 5mg"
+    ],
+    "allergies": [
+      "ACE Inhibitors"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 197,
+      "ldl": 173,
+      "hdl": 39,
+      "triglycerides": 95,
+      "fasting_glucose": 93,
+      "hba1c": 5.3,
+      "creatinine": 1.4,
+      "egfr": 71,
+      "bnp": 46,
+      "troponin": 0.02,
+      "crp": 1.6
+    },
+    "visit_history": [
+      {
+        "date": "2026-04-11",
+        "systolic_bp": 141,
+        "diastolic_bp": 90,
+        "heart_rate": 191,
+        "cholesterol": 199,
+        "weight_kg": 54.8,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-05-14",
+        "systolic_bp": 143,
+        "diastolic_bp": 74,
+        "heart_rate": 193,
+        "cholesterol": 209,
+        "weight_kg": 66.6,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-07-28",
+        "systolic_bp": 131,
+        "diastolic_bp": 70,
+        "heart_rate": 180,
+        "cholesterol": 188,
+        "weight_kg": 66.6,
+        "notes": "Routine Clinical Monitoring"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 22.3,
+    "family_history_cvd": true,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2025-05-22"
+  },
+  {
+    "id": "CG-IN-0035",
+    "first_name": "Shilpa",
+    "last_name": "Mishra",
+    "age": 75,
+    "sex": 0,
+    "blood_type": "B-",
+    "email": "shilpa.mishra@medmail.in",
+    "phone": "+91 992354 1505",
+    "address": "Flat 400, Banjara Hills, Hyderabad, Telangana",
+    "insurance_id": "ABHA-TS-934541",
+    "cp": 3,
+    "trestbps": 129,
+    "chol": 155,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 187,
+    "exang": 0,
+    "oldpeak": 0.4,
+    "slope": 1,
+    "ca": 0,
+    "thal": 1,
+    "conditions": [
+      "Atrial Fibrillation",
+      "Chronic Kidney Disease"
+    ],
+    "medications": [],
+    "allergies": [
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      },
+      {
+        "gene": "NOS3",
+        "variant": "G894T",
+        "risk": "Coronary vasospasm & endothelial dysfunction"
+      },
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 155,
+      "ldl": 174,
+      "hdl": 56,
+      "triglycerides": 233,
+      "fasting_glucose": 104,
+      "hba1c": 5.3,
+      "creatinine": 1.1,
+      "egfr": 112,
+      "bnp": 68,
+      "troponin": 0.026,
+      "crp": 1.3
+    },
+    "visit_history": [
+      {
+        "date": "2025-08-12",
+        "systolic_bp": 118,
+        "diastolic_bp": 95,
+        "heart_rate": 183,
+        "cholesterol": 137,
+        "weight_kg": 72.4,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2025-10-02",
+        "systolic_bp": 122,
+        "diastolic_bp": 83,
+        "heart_rate": 181,
+        "cholesterol": 145,
+        "weight_kg": 59.9,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2025-11-01",
+        "systolic_bp": 129,
+        "diastolic_bp": 81,
+        "heart_rate": 177,
+        "cholesterol": 168,
+        "weight_kg": 78.7,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-01-27",
+        "systolic_bp": 139,
+        "diastolic_bp": 72,
+        "heart_rate": 188,
+        "cholesterol": 161,
+        "weight_kg": 69.6,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-03-12",
+        "systolic_bp": 121,
+        "diastolic_bp": 78,
+        "heart_rate": 175,
+        "cholesterol": 152,
+        "weight_kg": 64.8,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-04-23",
+        "systolic_bp": 122,
+        "diastolic_bp": 94,
+        "heart_rate": 193,
+        "cholesterol": 156,
+        "weight_kg": 90.6,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-07-22",
+        "systolic_bp": 136,
+        "diastolic_bp": 80,
+        "heart_rate": 190,
+        "cholesterol": 144,
+        "weight_kg": 66.6,
+        "notes": "Annual Comprehensive Checkup"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 23.6,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2026-01-10"
+  },
+  {
+    "id": "CG-IN-0036",
+    "first_name": "Sachin",
+    "last_name": "Mehta",
+    "age": 64,
+    "sex": 1,
+    "blood_type": "AB+",
+    "email": "sachin.mehta@medmail.in",
+    "phone": "+91 997434 9019",
+    "address": "Flat 743, Indiranagar, Ahmedabad, Gujarat",
+    "insurance_id": "ABHA-GJ-249077",
+    "cp": 3,
+    "trestbps": 112,
+    "chol": 189,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 191,
+    "exang": 0,
+    "oldpeak": 1.4,
+    "slope": 1,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Type 2 Diabetes Mellitus"
+    ],
+    "medications": [
+      "Carvedilol 6.25mg",
+      "Hydrochlorothiazide 12.5mg"
+    ],
+    "allergies": [
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 189,
+      "ldl": 87,
+      "hdl": 58,
+      "triglycerides": 105,
+      "fasting_glucose": 89,
+      "hba1c": 5.5,
+      "creatinine": 0.8,
+      "egfr": 66,
+      "bnp": 46,
+      "troponin": 0.009,
+      "crp": 1.1
+    },
+    "visit_history": [
+      {
+        "date": "2026-01-13",
+        "systolic_bp": 118,
+        "diastolic_bp": 76,
+        "heart_rate": 195,
+        "cholesterol": 203,
+        "weight_kg": 93.4,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-02-02",
+        "systolic_bp": 117,
+        "diastolic_bp": 76,
+        "heart_rate": 195,
+        "cholesterol": 205,
+        "weight_kg": 59.1,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-05-16",
+        "systolic_bp": 119,
+        "diastolic_bp": 72,
+        "heart_rate": 195,
+        "cholesterol": 184,
+        "weight_kg": 86.2,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-06-15",
+        "systolic_bp": 125,
+        "diastolic_bp": 91,
+        "heart_rate": 194,
+        "cholesterol": 193,
+        "weight_kg": 88.2,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-07-24",
+        "systolic_bp": 126,
+        "diastolic_bp": 70,
+        "heart_rate": 190,
+        "cholesterol": 178,
+        "weight_kg": 84.6,
+        "notes": "Post-Stress Test Review"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 25.1,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-05-15"
+  },
+  {
+    "id": "CG-IN-0037",
+    "first_name": "Ashok",
+    "last_name": "Mishra",
+    "age": 72,
+    "sex": 1,
+    "blood_type": "AB-",
+    "email": "ashok.mishra@medmail.in",
+    "phone": "+91 888291 1152",
+    "address": "Flat 224, Banjara Hills, Pune, Maharashtra",
+    "insurance_id": "ABHA-MH-108454",
+    "cp": 3,
+    "trestbps": 125,
+    "chol": 155,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 197,
+    "exang": 0,
+    "oldpeak": 1.0,
+    "slope": 0,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Metabolic Syndrome"
+    ],
+    "medications": [],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      },
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 155,
+      "ldl": 162,
+      "hdl": 46,
+      "triglycerides": 199,
+      "fasting_glucose": 77,
+      "hba1c": 5.4,
+      "creatinine": 0.7,
+      "egfr": 111,
+      "bnp": 24,
+      "troponin": 0.009,
+      "crp": 0.9
+    },
+    "visit_history": [
+      {
+        "date": "2026-02-14",
+        "systolic_bp": 118,
+        "diastolic_bp": 95,
+        "heart_rate": 190,
+        "cholesterol": 142,
+        "weight_kg": 79.5,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-03-07",
+        "systolic_bp": 124,
+        "diastolic_bp": 89,
+        "heart_rate": 195,
+        "cholesterol": 147,
+        "weight_kg": 54.2,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-04-11",
+        "systolic_bp": 127,
+        "diastolic_bp": 68,
+        "heart_rate": 195,
+        "cholesterol": 149,
+        "weight_kg": 93.8,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-07-06",
+        "systolic_bp": 116,
+        "diastolic_bp": 88,
+        "heart_rate": 195,
+        "cholesterol": 166,
+        "weight_kg": 52.7,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-07-11",
+        "systolic_bp": 131,
+        "diastolic_bp": 72,
+        "heart_rate": 195,
+        "cholesterol": 168,
+        "weight_kg": 85.1,
+        "notes": "Cardiology OPD Follow-up"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 29.9,
+    "family_history_cvd": false,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-11-09"
+  },
+  {
+    "id": "CG-IN-0038",
+    "first_name": "Sachin",
+    "last_name": "Chopra",
+    "age": 33,
+    "sex": 1,
+    "blood_type": "B-",
+    "email": "sachin.chopra@medmail.in",
+    "phone": "+91 999108 7322",
+    "address": "Flat 612, Brigade Road, Bengaluru, Karnataka",
+    "insurance_id": "ABHA-KA-218220",
+    "cp": 0,
+    "trestbps": 159,
+    "chol": 270,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 119,
+    "exang": 1,
+    "oldpeak": 4.0,
+    "slope": 1,
+    "ca": 3,
+    "thal": 2,
+    "conditions": [
+      "Ischemic Heart Disease",
+      "Atrial Fibrillation"
+    ],
+    "medications": [
+      "Spironolactone 25mg",
+      "Carvedilol 6.25mg",
+      "Telmisartan 40mg"
+    ],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)",
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 270,
+      "ldl": 178,
+      "hdl": 51,
+      "triglycerides": 142,
+      "fasting_glucose": 105,
+      "hba1c": 5.3,
+      "creatinine": 0.9,
+      "egfr": 100,
+      "bnp": 271,
+      "troponin": 0.156,
+      "crp": 9.6
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-28",
+        "systolic_bp": 166,
+        "diastolic_bp": 87,
+        "heart_rate": 127,
+        "cholesterol": 270,
+        "weight_kg": 84.7,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-06-01",
+        "systolic_bp": 172,
+        "diastolic_bp": 72,
+        "heart_rate": 111,
+        "cholesterol": 269,
+        "weight_kg": 79.1,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-08-07",
+        "systolic_bp": 171,
+        "diastolic_bp": 71,
+        "heart_rate": 122,
+        "cholesterol": 276,
+        "weight_kg": 66.8,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 28.4,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-06-27"
+  },
+  {
+    "id": "CG-IN-0039",
+    "first_name": "Pradeep",
+    "last_name": "Saxena",
+    "age": 36,
+    "sex": 1,
+    "blood_type": "O+",
+    "email": "pradeep.saxena@medmail.in",
+    "phone": "+91 981480 6488",
+    "address": "Flat 379, Civil Lines, Kochi, Kerala",
+    "insurance_id": "ABHA-KL-946313",
+    "cp": 0,
+    "trestbps": 183,
+    "chol": 279,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 143,
+    "exang": 1,
+    "oldpeak": 4.8,
+    "slope": 0,
+    "ca": 1,
+    "thal": 2,
+    "conditions": [
+      "Metabolic Syndrome",
+      "Obstructive Sleep Apnea",
+      "Coronary Artery Disease",
+      "Ischemic Heart Disease"
+    ],
+    "medications": [
+      "Carvedilol 6.25mg",
+      "Losartan 50mg",
+      "Ramipril 5mg",
+      "Clopidogrel 75mg"
+    ],
+    "allergies": [
+      "Statins",
+      "Penicillin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "NOS3",
+        "variant": "G894T",
+        "risk": "Coronary vasospasm & endothelial dysfunction"
+      },
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      },
+      {
+        "gene": "ACE",
+        "variant": "I/D polymorphism",
+        "risk": "Essential hypertension susceptibility"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 279,
+      "ldl": 136,
+      "hdl": 65,
+      "triglycerides": 290,
+      "fasting_glucose": 180,
+      "hba1c": 8.4,
+      "creatinine": 0.9,
+      "egfr": 66,
+      "bnp": 503,
+      "troponin": 0.181,
+      "crp": 5.1
+    },
+    "visit_history": [
+      {
+        "date": "2026-01-06",
+        "systolic_bp": 190,
+        "diastolic_bp": 87,
+        "heart_rate": 129,
+        "cholesterol": 280,
+        "weight_kg": 80.0,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-02-26",
+        "systolic_bp": 171,
+        "diastolic_bp": 90,
+        "heart_rate": 132,
+        "cholesterol": 261,
+        "weight_kg": 58.9,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-03-05",
+        "systolic_bp": 178,
+        "diastolic_bp": 69,
+        "heart_rate": 135,
+        "cholesterol": 266,
+        "weight_kg": 90.8,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-05-04",
+        "systolic_bp": 181,
+        "diastolic_bp": 80,
+        "heart_rate": 146,
+        "cholesterol": 265,
+        "weight_kg": 65.0,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-08-10",
+        "systolic_bp": 180,
+        "diastolic_bp": 70,
+        "heart_rate": 144,
+        "cholesterol": 274,
+        "weight_kg": 92.9,
+        "notes": "Lipid Profile & BP Evaluation"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 20.5,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-02-08"
+  },
+  {
+    "id": "CG-IN-0040",
+    "first_name": "Amit",
+    "last_name": "Patel",
+    "age": 60,
+    "sex": 1,
+    "blood_type": "B-",
+    "email": "amit.patel@medmail.in",
+    "phone": "+91 944201 9954",
+    "address": "Flat 255, Malabar Hill, Ahmedabad, Gujarat",
+    "insurance_id": "ABHA-GJ-897423",
+    "cp": 3,
+    "trestbps": 128,
+    "chol": 175,
+    "fbs": 0,
+    "restecg": 0,
+    "thalach": 158,
+    "exang": 0,
+    "oldpeak": 1.3,
+    "slope": 0,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [],
+    "medications": [],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      },
+      {
+        "gene": "ACE",
+        "variant": "I/D polymorphism",
+        "risk": "Essential hypertension susceptibility"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 175,
+      "ldl": 111,
+      "hdl": 37,
+      "triglycerides": 231,
+      "fasting_glucose": 101,
+      "hba1c": 4.8,
+      "creatinine": 0.9,
+      "egfr": 88,
+      "bnp": 46,
+      "troponin": 0.019,
+      "crp": 1.6
+    },
+    "visit_history": [
+      {
+        "date": "2026-01-20",
+        "systolic_bp": 118,
+        "diastolic_bp": 96,
+        "heart_rate": 157,
+        "cholesterol": 175,
+        "weight_kg": 84.5,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-04-03",
+        "systolic_bp": 137,
+        "diastolic_bp": 96,
+        "heart_rate": 144,
+        "cholesterol": 168,
+        "weight_kg": 61.4,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-05-19",
+        "systolic_bp": 139,
+        "diastolic_bp": 78,
+        "heart_rate": 151,
+        "cholesterol": 161,
+        "weight_kg": 76.0,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-06-17",
+        "systolic_bp": 117,
+        "diastolic_bp": 85,
+        "heart_rate": 168,
+        "cholesterol": 183,
+        "weight_kg": 61.4,
+        "notes": "Post-Stress Test Review"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 33.5,
+    "family_history_cvd": true,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2024-12-24"
+  },
+  {
+    "id": "CG-IN-0041",
+    "first_name": "Abhishek",
+    "last_name": "Hegde",
+    "age": 68,
+    "sex": 1,
+    "blood_type": "AB+",
+    "email": "abhishek.hegde@medmail.in",
+    "phone": "+91 982481 3582",
+    "address": "Flat 822, FC Road, Mumbai, Maharashtra",
+    "insurance_id": "ABHA-MH-946826",
+    "cp": 0,
+    "trestbps": 182,
+    "chol": 331,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 149,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 2,
+    "ca": 1,
+    "thal": 3,
+    "conditions": [
+      "Coronary Artery Disease",
+      "Type 2 Diabetes Mellitus",
+      "Hypertension",
+      "Obstructive Sleep Apnea",
+      "Peripheral Vascular Disease"
+    ],
+    "medications": [
+      "Clopidogrel 75mg",
+      "Carvedilol 6.25mg",
+      "Metformin 500mg SR"
+    ],
+    "allergies": [
+      "Sulphonamides",
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "NOS3",
+        "variant": "G894T",
+        "risk": "Coronary vasospasm & endothelial dysfunction"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 331,
+      "ldl": 127,
+      "hdl": 61,
+      "triglycerides": 170,
+      "fasting_glucose": 98,
+      "hba1c": 4.9,
+      "creatinine": 1.1,
+      "egfr": 76,
+      "bnp": 351,
+      "troponin": 0.095,
+      "crp": 5.1
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-09",
+        "systolic_bp": 196,
+        "diastolic_bp": 91,
+        "heart_rate": 144,
+        "cholesterol": 333,
+        "weight_kg": 71.0,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-04-13",
+        "systolic_bp": 176,
+        "diastolic_bp": 72,
+        "heart_rate": 158,
+        "cholesterol": 319,
+        "weight_kg": 58.5,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-06-11",
+        "systolic_bp": 179,
+        "diastolic_bp": 76,
+        "heart_rate": 161,
+        "cholesterol": 333,
+        "weight_kg": 90.9,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-07-06",
+        "systolic_bp": 196,
+        "diastolic_bp": 80,
+        "heart_rate": 136,
+        "cholesterol": 349,
+        "weight_kg": 54.6,
+        "notes": "Lipid Profile & BP Evaluation"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 28.5,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2026-01-31"
+  },
+  {
+    "id": "CG-IN-0042",
+    "first_name": "Neha",
+    "last_name": "Kulkarni",
+    "age": 73,
+    "sex": 0,
+    "blood_type": "A+",
+    "email": "neha.kulkarni@medmail.in",
+    "phone": "+91 944267 9614",
+    "address": "Flat 492, Indiranagar, Kolkata, West Bengal",
+    "insurance_id": "ABHA-WB-361250",
+    "cp": 2,
+    "trestbps": 159,
+    "chol": 301,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 147,
+    "exang": 0,
+    "oldpeak": 1.7,
+    "slope": 0,
+    "ca": 3,
+    "thal": 3,
+    "conditions": [
+      "Dyslipidemia",
+      "Type 2 Diabetes Mellitus",
+      "Hypertension"
+    ],
+    "medications": [
+      "Aspirin 75mg",
+      "Hydrochlorothiazide 12.5mg",
+      "Ramipril 5mg"
+    ],
+    "allergies": [
+      "Aspirin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 301,
+      "ldl": 183,
+      "hdl": 41,
+      "triglycerides": 98,
+      "fasting_glucose": 87,
+      "hba1c": 5.3,
+      "creatinine": 1.2,
+      "egfr": 111,
+      "bnp": 151,
+      "troponin": 0.056,
+      "crp": 6.1
+    },
+    "visit_history": [
+      {
+        "date": "2025-12-09",
+        "systolic_bp": 152,
+        "diastolic_bp": 79,
+        "heart_rate": 138,
+        "cholesterol": 294,
+        "weight_kg": 63.5,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-02-18",
+        "systolic_bp": 173,
+        "diastolic_bp": 93,
+        "heart_rate": 142,
+        "cholesterol": 290,
+        "weight_kg": 53.8,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-04-20",
+        "systolic_bp": 152,
+        "diastolic_bp": 86,
+        "heart_rate": 145,
+        "cholesterol": 308,
+        "weight_kg": 72.8,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-07-03",
+        "systolic_bp": 167,
+        "diastolic_bp": 88,
+        "heart_rate": 134,
+        "cholesterol": 299,
+        "weight_kg": 90.5,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-07-09",
+        "systolic_bp": 149,
+        "diastolic_bp": 74,
+        "heart_rate": 152,
+        "cholesterol": 311,
+        "weight_kg": 86.0,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 24.9,
+    "family_history_cvd": true,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2025-07-14"
+  },
+  {
+    "id": "CG-IN-0043",
+    "first_name": "Deepak",
+    "last_name": "Reddy",
+    "age": 52,
+    "sex": 1,
+    "blood_type": "A-",
+    "email": "deepak.reddy@medmail.in",
+    "phone": "+91 992817 9622",
+    "address": "Flat 483, FC Road, Mumbai, Maharashtra",
+    "insurance_id": "ABHA-MH-482614",
+    "cp": 2,
+    "trestbps": 106,
+    "chol": 190,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 145,
+    "exang": 0,
+    "oldpeak": 0.7,
+    "slope": 1,
+    "ca": 1,
+    "thal": 1,
+    "conditions": [],
+    "medications": [],
+    "allergies": [
+      "NSAIDs"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      },
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      },
+      {
+        "gene": "ACE",
+        "variant": "I/D polymorphism",
+        "risk": "Essential hypertension susceptibility"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 190,
+      "ldl": 173,
+      "hdl": 40,
+      "triglycerides": 177,
+      "fasting_glucose": 83,
+      "hba1c": 5.5,
+      "creatinine": 1.5,
+      "egfr": 91,
+      "bnp": 22,
+      "troponin": 0.006,
+      "crp": 1.6
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-07",
+        "systolic_bp": 94,
+        "diastolic_bp": 84,
+        "heart_rate": 145,
+        "cholesterol": 172,
+        "weight_kg": 65.9,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-03-29",
+        "systolic_bp": 103,
+        "diastolic_bp": 73,
+        "heart_rate": 145,
+        "cholesterol": 174,
+        "weight_kg": 55.8,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-05-27",
+        "systolic_bp": 112,
+        "diastolic_bp": 86,
+        "heart_rate": 134,
+        "cholesterol": 208,
+        "weight_kg": 91.8,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-07-31",
+        "systolic_bp": 112,
+        "diastolic_bp": 78,
+        "heart_rate": 155,
+        "cholesterol": 194,
+        "weight_kg": 90.4,
+        "notes": "Cardiology OPD Follow-up"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 33.6,
+    "family_history_cvd": false,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-07-22"
+  },
+  {
+    "id": "CG-IN-0044",
+    "first_name": "Aditya",
+    "last_name": "Reddy",
+    "age": 48,
+    "sex": 1,
+    "blood_type": "O-",
+    "email": "aditya.reddy@medmail.in",
+    "phone": "+91 917149 2661",
+    "address": "Flat 692, Civil Lines, Lucknow, Uttar Pradesh",
+    "insurance_id": "ABHA-UP-969067",
+    "cp": 3,
+    "trestbps": 136,
+    "chol": 195,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 153,
+    "exang": 0,
+    "oldpeak": 0.8,
+    "slope": 2,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [],
+    "medications": [
+      "Carvedilol 6.25mg"
+    ],
+    "allergies": [
+      "Aspirin",
+      "Sulphonamides"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      },
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      },
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 195,
+      "ldl": 162,
+      "hdl": 32,
+      "triglycerides": 102,
+      "fasting_glucose": 96,
+      "hba1c": 5.2,
+      "creatinine": 1.1,
+      "egfr": 71,
+      "bnp": 67,
+      "troponin": 0.02,
+      "crp": 1.2
+    },
+    "visit_history": [
+      {
+        "date": "2026-03-10",
+        "systolic_bp": 131,
+        "diastolic_bp": 90,
+        "heart_rate": 140,
+        "cholesterol": 199,
+        "weight_kg": 62.8,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-05-09",
+        "systolic_bp": 128,
+        "diastolic_bp": 78,
+        "heart_rate": 161,
+        "cholesterol": 181,
+        "weight_kg": 62.0,
+        "notes": "Routine Clinical Monitoring"
+      },
+      {
+        "date": "2026-05-16",
+        "systolic_bp": 144,
+        "diastolic_bp": 96,
+        "heart_rate": 140,
+        "cholesterol": 198,
+        "weight_kg": 70.8,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-08",
+        "systolic_bp": 134,
+        "diastolic_bp": 93,
+        "heart_rate": 157,
+        "cholesterol": 191,
+        "weight_kg": 78.9,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 30.9,
+    "family_history_cvd": true,
+    "exercise_frequency": "Light Walking (1-2x/week)",
+    "registered_date": "2025-03-26"
+  },
+  {
+    "id": "CG-IN-0045",
+    "first_name": "Meera",
+    "last_name": "Sharma",
+    "age": 30,
+    "sex": 0,
+    "blood_type": "AB+",
+    "email": "meera.sharma@medmail.in",
+    "phone": "+91 948715 9013",
+    "address": "Flat 194, Anna Salai, Pune, Maharashtra",
+    "insurance_id": "ABHA-MH-793150",
+    "cp": 1,
+    "trestbps": 109,
+    "chol": 198,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 152,
+    "exang": 0,
+    "oldpeak": 0.2,
+    "slope": 2,
+    "ca": 1,
+    "thal": 1,
+    "conditions": [
+      "Hypertension"
+    ],
+    "medications": [
+      "Clopidogrel 75mg",
+      "Spironolactone 25mg"
+    ],
+    "allergies": [
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 198,
+      "ldl": 95,
+      "hdl": 38,
+      "triglycerides": 96,
+      "fasting_glucose": 85,
+      "hba1c": 4.9,
+      "creatinine": 1.0,
+      "egfr": 60,
+      "bnp": 75,
+      "troponin": 0.03,
+      "crp": 1.0
+    },
+    "visit_history": [
+      {
+        "date": "2026-04-18",
+        "systolic_bp": 106,
+        "diastolic_bp": 77,
+        "heart_rate": 144,
+        "cholesterol": 186,
+        "weight_kg": 54.1,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-05-18",
+        "systolic_bp": 98,
+        "diastolic_bp": 79,
+        "heart_rate": 137,
+        "cholesterol": 207,
+        "weight_kg": 55.7,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-07-25",
+        "systolic_bp": 103,
+        "diastolic_bp": 74,
+        "heart_rate": 150,
+        "cholesterol": 215,
+        "weight_kg": 82.3,
+        "notes": "Glycemic & CV Risk Assessment"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 27.7,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2025-06-06"
+  },
+  {
+    "id": "CG-IN-0046",
+    "first_name": "Nikhil",
+    "last_name": "Patel",
+    "age": 39,
+    "sex": 1,
+    "blood_type": "AB+",
+    "email": "nikhil.patel@medmail.in",
+    "phone": "+91 979775 6633",
+    "address": "Flat 493, Banjara Hills, Chennai, Tamil Nadu",
+    "insurance_id": "ABHA-TN-530849",
+    "cp": 3,
+    "trestbps": 119,
+    "chol": 189,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 178,
+    "exang": 1,
+    "oldpeak": 1.1,
+    "slope": 2,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Hypertension"
+    ],
+    "medications": [
+      "Hydrochlorothiazide 12.5mg",
+      "Clopidogrel 75mg"
+    ],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)",
+      "Codeine"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LPA",
+        "variant": "rs10455872",
+        "risk": "Elevated Lipoprotein(a) cardiovascular risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 189,
+      "ldl": 170,
+      "hdl": 65,
+      "triglycerides": 290,
+      "fasting_glucose": 128,
+      "hba1c": 6.2,
+      "creatinine": 0.8,
+      "egfr": 62,
+      "bnp": 28,
+      "troponin": 0.022,
+      "crp": 0.6
+    },
+    "visit_history": [
+      {
+        "date": "2025-11-07",
+        "systolic_bp": 117,
+        "diastolic_bp": 95,
+        "heart_rate": 171,
+        "cholesterol": 204,
+        "weight_kg": 71.2,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-02-25",
+        "systolic_bp": 117,
+        "diastolic_bp": 91,
+        "heart_rate": 188,
+        "cholesterol": 175,
+        "weight_kg": 55.7,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-05-21",
+        "systolic_bp": 108,
+        "diastolic_bp": 81,
+        "heart_rate": 165,
+        "cholesterol": 198,
+        "weight_kg": 60.5,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-06-26",
+        "systolic_bp": 131,
+        "diastolic_bp": 82,
+        "heart_rate": 168,
+        "cholesterol": 181,
+        "weight_kg": 92.8,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-08-10",
+        "systolic_bp": 119,
+        "diastolic_bp": 96,
+        "heart_rate": 190,
+        "cholesterol": 173,
+        "weight_kg": 73.1,
+        "notes": "Lipid Profile & BP Evaluation"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 26.8,
+    "family_history_cvd": true,
+    "exercise_frequency": "Active (5+ days/week)",
+    "registered_date": "2026-05-24"
+  },
+  {
+    "id": "CG-IN-0047",
+    "first_name": "Lakshmi",
+    "last_name": "Iyer",
+    "age": 45,
+    "sex": 0,
+    "blood_type": "O-",
+    "email": "lakshmi.iyer@medmail.in",
+    "phone": "+91 881500 4963",
+    "address": "Flat 709, Salt Lake Sector V, Kochi, Kerala",
+    "insurance_id": "ABHA-KL-490559",
+    "cp": 1,
+    "trestbps": 130,
+    "chol": 159,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 167,
+    "exang": 1,
+    "oldpeak": 0.5,
+    "slope": 1,
+    "ca": 0,
+    "thal": 2,
+    "conditions": [
+      "Coronary Artery Disease"
+    ],
+    "medications": [],
+    "allergies": [
+      "No Known Drug Allergies (NKDA)",
+      "Statins"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "LDLR",
+        "variant": "rs688",
+        "risk": "Familial hypercholesterolemia predisposition"
+      },
+      {
+        "gene": "MTHFR",
+        "variant": "C677T",
+        "risk": "Hyperhomocysteinemia & endothelial risk"
+      },
+      {
+        "gene": "ACE",
+        "variant": "I/D polymorphism",
+        "risk": "Essential hypertension susceptibility"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 159,
+      "ldl": 74,
+      "hdl": 61,
+      "triglycerides": 102,
+      "fasting_glucose": 95,
+      "hba1c": 5.4,
+      "creatinine": 1.0,
+      "egfr": 109,
+      "bnp": 79,
+      "troponin": 0.017,
+      "crp": 2.3
+    },
+    "visit_history": [
+      {
+        "date": "2026-02-12",
+        "systolic_bp": 124,
+        "diastolic_bp": 96,
+        "heart_rate": 178,
+        "cholesterol": 153,
+        "weight_kg": 87.2,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-03-04",
+        "systolic_bp": 133,
+        "diastolic_bp": 92,
+        "heart_rate": 168,
+        "cholesterol": 164,
+        "weight_kg": 86.5,
+        "notes": "Lipid Profile & BP Evaluation"
+      },
+      {
+        "date": "2026-04-16",
+        "systolic_bp": 127,
+        "diastolic_bp": 90,
+        "heart_rate": 168,
+        "cholesterol": 166,
+        "weight_kg": 57.7,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-04-25",
+        "systolic_bp": 138,
+        "diastolic_bp": 70,
+        "heart_rate": 158,
+        "cholesterol": 169,
+        "weight_kg": 60.9,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-06-29",
+        "systolic_bp": 132,
+        "diastolic_bp": 92,
+        "heart_rate": 178,
+        "cholesterol": 161,
+        "weight_kg": 63.3,
+        "notes": "Titration of Antihypertensive Regimen"
+      }
+    ],
+    "smoking_status": "Former Smoker",
+    "bmi": 22.2,
+    "family_history_cvd": false,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2025-07-14"
+  },
+  {
+    "id": "CG-IN-0048",
+    "first_name": "Tanvi",
+    "last_name": "Bose",
+    "age": 44,
+    "sex": 0,
+    "blood_type": "A+",
+    "email": "tanvi.bose@medmail.in",
+    "phone": "+91 947628 7361",
+    "address": "Flat 698, Brigade Road, Lucknow, Uttar Pradesh",
+    "insurance_id": "ABHA-UP-872519",
+    "cp": 0,
+    "trestbps": 164,
+    "chol": 247,
+    "fbs": 0,
+    "restecg": 2,
+    "thalach": 105,
+    "exang": 0,
+    "oldpeak": 4.1,
+    "slope": 2,
+    "ca": 3,
+    "thal": 2,
+    "conditions": [
+      "Hypertension",
+      "Peripheral Vascular Disease",
+      "Chronic Kidney Disease"
+    ],
+    "medications": [
+      "Glimepiride 1mg",
+      "Telmisartan 40mg",
+      "Spironolactone 25mg",
+      "Hydrochlorothiazide 12.5mg",
+      "Torsemide 10mg"
+    ],
+    "allergies": [
+      "NSAIDs"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "MYBPC3",
+        "variant": "25-bp deletion",
+        "risk": "South Asian specific cardiomyopathy risk"
+      },
+      {
+        "gene": "TCF7L2",
+        "variant": "rs7903146",
+        "risk": "Cardiometabolic & diabetic predisposition"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 247,
+      "ldl": 185,
+      "hdl": 35,
+      "triglycerides": 296,
+      "fasting_glucose": 97,
+      "hba1c": 5.3,
+      "creatinine": 1.4,
+      "egfr": 53,
+      "bnp": 455,
+      "troponin": 0.13,
+      "crp": 5.4
+    },
+    "visit_history": [
+      {
+        "date": "2026-01-04",
+        "systolic_bp": 160,
+        "diastolic_bp": 76,
+        "heart_rate": 110,
+        "cholesterol": 248,
+        "weight_kg": 59.9,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2026-02-15",
+        "systolic_bp": 173,
+        "diastolic_bp": 71,
+        "heart_rate": 105,
+        "cholesterol": 233,
+        "weight_kg": 66.1,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-04-02",
+        "systolic_bp": 173,
+        "diastolic_bp": 94,
+        "heart_rate": 116,
+        "cholesterol": 252,
+        "weight_kg": 75.6,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-06-03",
+        "systolic_bp": 173,
+        "diastolic_bp": 84,
+        "heart_rate": 116,
+        "cholesterol": 254,
+        "weight_kg": 76.5,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-07-19",
+        "systolic_bp": 164,
+        "diastolic_bp": 95,
+        "heart_rate": 101,
+        "cholesterol": 258,
+        "weight_kg": 62.6,
+        "notes": "Annual Comprehensive Checkup"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 34.4,
+    "family_history_cvd": true,
+    "exercise_frequency": "Moderate Exercise (3-4x/week)",
+    "registered_date": "2024-06-18"
+  },
+  {
+    "id": "CG-IN-0049",
+    "first_name": "Anjali",
+    "last_name": "Sen",
+    "age": 71,
+    "sex": 0,
+    "blood_type": "A+",
+    "email": "anjali.sen@medmail.in",
+    "phone": "+91 948029 8821",
+    "address": "Flat 139, Vasant Kunj, Ahmedabad, Gujarat",
+    "insurance_id": "ABHA-GJ-501936",
+    "cp": 3,
+    "trestbps": 127,
+    "chol": 219,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 161,
+    "exang": 0,
+    "oldpeak": 1.2,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "conditions": [
+      "Ischemic Heart Disease",
+      "Type 2 Diabetes Mellitus"
+    ],
+    "medications": [
+      "Metoprolol Succinate 50mg"
+    ],
+    "allergies": [
+      "NSAIDs",
+      "ACE Inhibitors"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "9p21.3",
+        "variant": "rs1333049",
+        "risk": "South Asian early CAD susceptibility locus"
+      },
+      {
+        "gene": "PCSK9",
+        "variant": "R46L",
+        "risk": "Protective low LDL phenotype"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 219,
+      "ldl": 96,
+      "hdl": 42,
+      "triglycerides": 237,
+      "fasting_glucose": 82,
+      "hba1c": 5.2,
+      "creatinine": 1.5,
+      "egfr": 61,
+      "bnp": 31,
+      "troponin": 0.023,
+      "crp": 1.7
+    },
+    "visit_history": [
+      {
+        "date": "2026-01-02",
+        "systolic_bp": 135,
+        "diastolic_bp": 73,
+        "heart_rate": 156,
+        "cholesterol": 204,
+        "weight_kg": 52.2,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-03-27",
+        "systolic_bp": 125,
+        "diastolic_bp": 95,
+        "heart_rate": 168,
+        "cholesterol": 212,
+        "weight_kg": 84.7,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-05-12",
+        "systolic_bp": 121,
+        "diastolic_bp": 84,
+        "heart_rate": 149,
+        "cholesterol": 225,
+        "weight_kg": 74.3,
+        "notes": "Titration of Antihypertensive Regimen"
+      },
+      {
+        "date": "2026-05-31",
+        "systolic_bp": 119,
+        "diastolic_bp": 72,
+        "heart_rate": 152,
+        "cholesterol": 222,
+        "weight_kg": 69.2,
+        "notes": "Annual Comprehensive Checkup"
+      },
+      {
+        "date": "2026-07-30",
+        "systolic_bp": 133,
+        "diastolic_bp": 77,
+        "heart_rate": 160,
+        "cholesterol": 208,
+        "weight_kg": 71.8,
+        "notes": "Preventive Health Assessment"
+      }
+    ],
+    "smoking_status": "Active Smoker",
+    "bmi": 22.5,
+    "family_history_cvd": false,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-08-06"
+  },
+  {
+    "id": "CG-IN-0050",
+    "first_name": "Vandana",
+    "last_name": "Sharma",
+    "age": 29,
+    "sex": 0,
+    "blood_type": "O-",
+    "email": "vandana.sharma@medmail.in",
+    "phone": "+91 981208 2458",
+    "address": "Flat 253, Connaught Place, Chandigarh, Punjab",
+    "insurance_id": "ABHA-PB-215795",
+    "cp": 1,
+    "trestbps": 184,
+    "chol": 323,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 114,
+    "exang": 1,
+    "oldpeak": 2.8,
+    "slope": 1,
+    "ca": 1,
+    "thal": 3,
+    "conditions": [
+      "Dyslipidemia",
+      "Ischemic Heart Disease",
+      "Chronic Kidney Disease",
+      "Peripheral Vascular Disease"
+    ],
+    "medications": [
+      "Ramipril 5mg",
+      "Metoprolol Succinate 50mg",
+      "Telmisartan 40mg",
+      "Clopidogrel 75mg",
+      "Aspirin 75mg",
+      "Hydrochlorothiazide 12.5mg"
+    ],
+    "allergies": [
+      "Aspirin"
+    ],
+    "genomic_markers": [
+      {
+        "gene": "APOE",
+        "variant": "epsilon-4/epsilon-4",
+        "risk": "High cardiovascular atherosclerosis risk"
+      }
+    ],
+    "lab_results": {
+      "total_cholesterol": 323,
+      "ldl": 115,
+      "hdl": 58,
+      "triglycerides": 165,
+      "fasting_glucose": 95,
+      "hba1c": 5.9,
+      "creatinine": 1.2,
+      "egfr": 76,
+      "bnp": 472,
+      "troponin": 0.208,
+      "crp": 5.7
+    },
+    "visit_history": [
+      {
+        "date": "2025-09-12",
+        "systolic_bp": 178,
+        "diastolic_bp": 87,
+        "heart_rate": 105,
+        "cholesterol": 321,
+        "weight_kg": 86.9,
+        "notes": "Post-Stress Test Review"
+      },
+      {
+        "date": "2025-10-14",
+        "systolic_bp": 195,
+        "diastolic_bp": 87,
+        "heart_rate": 102,
+        "cholesterol": 323,
+        "weight_kg": 56.8,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2025-11-15",
+        "systolic_bp": 180,
+        "diastolic_bp": 87,
+        "heart_rate": 118,
+        "cholesterol": 313,
+        "weight_kg": 69.6,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-01-01",
+        "systolic_bp": 194,
+        "diastolic_bp": 72,
+        "heart_rate": 105,
+        "cholesterol": 305,
+        "weight_kg": 64.6,
+        "notes": "Preventive Health Assessment"
+      },
+      {
+        "date": "2026-05-04",
+        "systolic_bp": 191,
+        "diastolic_bp": 69,
+        "heart_rate": 118,
+        "cholesterol": 308,
+        "weight_kg": 79.8,
+        "notes": "Cardiology OPD Follow-up"
+      },
+      {
+        "date": "2026-05-31",
+        "systolic_bp": 194,
+        "diastolic_bp": 71,
+        "heart_rate": 112,
+        "cholesterol": 333,
+        "weight_kg": 68.0,
+        "notes": "Glycemic & CV Risk Assessment"
+      },
+      {
+        "date": "2026-07-14",
+        "systolic_bp": 177,
+        "diastolic_bp": 71,
+        "heart_rate": 110,
+        "cholesterol": 307,
+        "weight_kg": 67.8,
+        "notes": "Glycemic & CV Risk Assessment"
+      }
+    ],
+    "smoking_status": "Non-Smoker",
+    "bmi": 31.2,
+    "family_history_cvd": true,
+    "exercise_frequency": "Sedentary",
+    "registered_date": "2025-10-12"
+  }
+]
